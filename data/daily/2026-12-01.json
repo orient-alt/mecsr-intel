@@ -1,0 +1,889 @@
+{
+ "schema": "mecsr-intel/1",
+ "date": "2026-12-01",
+ "weekday": "Tuesday",
+ "coverage": {
+  "from": "2026-11-30",
+  "to": "2026-11-30",
+  "label": "Monday 30 November 2026"
+ },
+ "status": "full",
+ "brief": [
+  "UAE: Dubai Mall has launched Dubai Mall Online, an app built by noon that delivers from the mall's shops free within an hour in Dubai and within three hours elsewhere in the UAE, though not every store is on it yet (Khaleej Times, 29 Nov).",
+  "Bahrain: Seef Properties signed Apparel Group and NAD Group Holdings at Cityscape Bahrain to bring Babies & More, OFF/PRICE, MINISO LAND, Burger King, Magnolia Bakery and four more brands to Seef Mall in Seef District, and to move LC Waikiki and Skechers to larger units (News of Bahrain, 29 and 30 Nov).",
+  "Türkiye: Beymen opened a store of about 2,000 m² on two floors at İstanbul Alışveriş Merkezi (Anadolu Agency, 27 Nov), and DeFacto and Saruhan Holding plan to invest 100 million TL in De'Longhi Coffee Lounge cafés inside DeFacto stores, with MENA flagships to be evaluated (Mall Report; Ekonomi Dünya, 30 Nov).",
+  "Turkish mall turnover per m² rose a nominal 27.3% in October to 22,436 TL, below 29.8% inflation, while footfall rose 6.5% (AYD and Akademetre index; Mall Report and ForInvest, 27 Nov).",
+  "Retailers: Lulu Retail opened a new Lulu Express store in Dubai (Reuters brief, 30 Nov), and Build Station is to liquidate its loss-making Spanish subsidiary (Argaam, 30 Nov)."
+ ],
+ "findings": [
+  {
+   "id": "2026-12-01-01",
+   "stream": "cx",
+   "type": "launch",
+   "country": "UAE",
+   "city": "Dubai",
+   "entity": "The Dubai Mall (Dubai Mall Online app)",
+   "company": "Emaar; app built by Noon E Commerce",
+   "member": false,
+   "title": "Dubai Mall launches Dubai Mall Online, an app built by noon with free delivery within an hour in Dubai",
+   "summary": "Emaar founder Mohamed Alabbar presented the Dubai Mall Online shopping app in a video posted on Sunday 29 Nov, calling it the first mall app that lets customers buy any item available in the mall (Khaleej Times, 29 Nov). Delivery is free through the app, within an hour in Dubai and within three hours in the other emirates. The app was developed by Noon E Commerce, also owned by Alabbar, and does not yet carry every store in the mall; no store count, payment or loyalty details were given.",
+   "why": "A super-regional mall selling its tenants' stock online with one-hour delivery sets a service benchmark that other GCC mall operators and their tenants will be measured against.",
+   "article_date": "2026-11-29",
+   "date_basis": "byline",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Khaleej Times",
+     "date": "2026-11-29",
+     "url": "https://www.khaleejtimes.com/uae/dubai-mall-online-app-launch-shopping-delivery-across-emirates",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-02",
+   "stream": "dest",
+   "type": "tenant",
+   "country": "Bahrain",
+   "city": "Manama",
+   "entity": "Seef Mall - Seef District",
+   "company": "Seef Properties",
+   "member": false,
+   "title": "Seef Properties signs Apparel Group and NAD Group Holdings to add and enlarge brands at Seef Mall in Seef District",
+   "summary": "Seef Properties signed two agreements on the sidelines of Cityscape Bahrain 2026 for Seef Mall in Seef District, which is being redeveloped while it trades (News of Bahrain, 29 and 30 Nov). Under the Apparel Group agreement, Babies & More and OFF/PRICE will join the mall and LC Waikiki and Skechers will move to new, larger premises. Under the NAD Group Holdings agreement, MINISO LAND, Burger King and Magnolia Bakery open in a first phase, followed by 361°, Jamba, Blaze Pizza and Moe's, whose locations are still being finalised; no opening dates or unit sizes were given.",
+   "why": "Named tenant deals show how Seef Mall is being re-let during its redevelopment, which matters for its directory listing and for MECSR's Bahrain contacts.",
+   "article_date": "2026-11-30",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "News of Bahrain",
+     "date": "2026-11-30",
+     "url": "https://www.newsofbahrain.com/en/article/seef-properties-and-nad-group-holdings-sign-strategic-agreement",
+     "tier": "B"
+    },
+    {
+     "outlet": "News of Bahrain",
+     "date": "2026-11-29",
+     "url": "https://www.newsofbahrain.com/en/article/seef-properties-signs-strategic-agreement-with-apparel-group",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-03",
+   "stream": "brand",
+   "type": "opening",
+   "country": "Türkiye",
+   "city": "Istanbul",
+   "entity": "Beymen, İstanbul Alışveriş Merkezi (İAM)",
+   "company": "Beymen",
+   "member": false,
+   "title": "Beymen opens a two-floor store of about 2,000 m² at İstanbul Alışveriş Merkezi",
+   "summary": "Luxury department store Beymen has opened a store of about 2,000 m² over two floors at İstanbul Alışveriş Merkezi, according to the company (Anadolu Agency, 27 Nov), and marked it with an invitation-only event (DHA, 27 Nov; Mall Report, 30 Nov). The ground floor carries women's designer and contemporary collections, Beymen Beauty Studio, Home & Gifts, Beymen Chocolate and eyewear, and the upper floor men's ready-to-wear, shoes and accessories, with two VIP rooms. DHA and Mall Report call the mall İAM, and the store's slogan, 'Moda Finansın Merkezinde' (fashion at the centre of finance), points to the new mall at the İstanbul Finance Centre where MANGO, MediaMarkt and ZEISS opened earlier; no report names the district, the mall's owner or the opening day.",
+   "why": "A luxury department-store anchor of this size adds weight to a new Istanbul mall that the directory has yet to identify and list.",
+   "article_date": "2026-11-27",
+   "date_basis": "byline",
+   "confidence": "High",
+   "sources": [
+    {
+     "outlet": "Anadolu Agency",
+     "date": "2026-11-27",
+     "url": "https://www.aa.com.tr/tr/isdunyasi/genel/beymen-istanbul-alisveris-merkezindeki-yeni-magazasini-acti/705868",
+     "tier": "A"
+    },
+    {
+     "outlet": "DHA (Demirören Haber Ajansı)",
+     "date": "2026-11-27",
+     "url": "https://www.dha.com.tr/yerel-haberler/istanbul/beymen-istanbul-alisveris-merkezindeki-magaza-2989611",
+     "tier": "B"
+    },
+    {
+     "outlet": "Mall Report",
+     "date": "2026-11-30",
+     "url": "https://mallreport.com.tr/beymen-istanbul-alisveris-merkezindeki-acilisini-ozel-bir-davetle-kutladi/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-04",
+   "stream": "brand",
+   "type": "launch",
+   "country": "Türkiye",
+   "city": "Istanbul",
+   "entity": "De'Longhi Coffee Lounge",
+   "company": "DeFacto and Saruhan Holding (joint venture)",
+   "member": false,
+   "title": "DeFacto and Saruhan Holding plan a 100 million TL investment in De'Longhi Coffee Lounge cafés inside DeFacto stores",
+   "summary": "DeFacto and Saruhan Holding announced on 30 Nov a 100 million TL investment in De'Longhi Coffee Lounge, their premium-coffee venture, whose first full-scope café, which they describe as the De'Longhi brand's first in the world, has opened inside DeFacto's Koru Florya store in Istanbul (Mall Report; Ekonomi Dünya, 30 Nov). The first phase targets DeFacto's busiest street and shopping-centre stores, in-store and through franchising, aiming for 40 locations by the end of 2030. Selected DeFacto flagship stores in the Middle East and North Africa are also to be evaluated.",
+   "why": "A fashion chain with a large mall estate is adding cafés to its stores, with a MENA phase in view that regional landlords leasing DeFacto units may be asked to accommodate.",
+   "article_date": "2026-11-30",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Mall Report",
+     "date": "2026-11-30",
+     "url": "https://mallreport.com.tr/defactodan-kahve-sektorune-100-milyon-tllik-yatirim/",
+     "tier": "B"
+    },
+    {
+     "outlet": "Ekonomi Dünya (credibility unverified: no byline)",
+     "date": "2026-11-30",
+     "url": "https://www.ekonomidunya.com/defactodan-kahve-pazarina-100-milyon-liralik-dev-hamle/115729",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-05",
+   "stream": "dest",
+   "type": "market",
+   "country": "Türkiye",
+   "city": "",
+   "entity": "AVM Endeksi (shopping centre index), October 2026",
+   "company": "AYD with Akademetre Research",
+   "member": false,
+   "title": "Turkish mall turnover per m² rises 27.3% in October, below 29.8% inflation, while footfall rises 6.5%",
+   "summary": "The shopping centre index that AYD prepares with Akademetre Research puts turnover per m² across Türkiye at 22,436 TL in October 2026, a nominal rise of 27.3% year on year, below annual consumer price inflation of 29.8% (Mall Report; ForInvest, 27 Nov). The visitor index rose 6.5% year on year. Economist Fatih Keresteci, quoted in both reports, reads the nominal rise as a real contraction of about 2%. AYD's own index page did not yet list October on 1 Dec.",
+   "why": "A monthly benchmark for Turkish mall trading: sales per m² are rising more slowly than prices while footfall grows, which bears on rents and tenant health across the directory's Türkiye listings.",
+   "article_date": "2026-11-27",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Mall Report",
+     "date": "2026-11-27",
+     "url": "https://mallreport.com.tr/avm-metrekare-verimlilik-endeksi-ekim-2026-doneminde-yuzde-273-artti/",
+     "tier": "B"
+    },
+    {
+     "outlet": "ForInvest (Foreks)",
+     "date": "2026-11-27",
+     "url": "https://www.foreks.com/haber/detay/6b092bae95131d72027e4eff/PICNEWS/tr/fon-krizi-avm-leri-de-vurdu-ekimde-cirolar-yuzde-2-azaldi-27-11-26/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-06",
+   "stream": "brand",
+   "type": "opening",
+   "country": "UAE",
+   "city": "Dubai",
+   "entity": "Lulu Express, Dubai",
+   "company": "Lulu Retail Holdings",
+   "member": false,
+   "title": "Lulu Retail opens a new Lulu Express store in Dubai, placed by one report at DIP Shopping Centre",
+   "summary": "Lulu Retail Holdings said on 30 Nov that it has opened a new Lulu Express store in Dubai, without naming the site (Reuters brief, 30 Nov). UAE Vartha (30 Nov) places the store at DIP Shopping Centre and lists groceries, fresh food, household and electronics ranges and self-checkout counters. Lulu's own release could not be found, so the location rests on that one report and the store's size is held back.",
+   "why": "Lulu said with its Q3 results that most of its planned stores will be small formats (see 9 Nov); Express stores in community centres feed the directory's anchor and tenant data.",
+   "article_date": "2026-11-30",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Reuters (brief, syndicated copy on The Daily Guardian)",
+     "date": "2026-11-30",
+     "url": "https://thedailyguardian.com/world/brief-lulu-retail-holdings-opens-new-lulu-express-store-in-dubai-uae-779453",
+     "tier": "B"
+    },
+    {
+     "outlet": "UAE Vartha (credibility unverified)",
+     "date": "2026-11-30",
+     "url": "https://english.uaevartha.com/lulu-opens-its-new-store-at-dip-shopping-centre-dubai/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-07",
+   "stream": "brand",
+   "type": "closure",
+   "country": "Saudi Arabia",
+   "city": "",
+   "entity": "Illus Illumination, S.L. (Spanish subsidiary)",
+   "company": "Marketing Home Group for Trading Co. (Build Station)",
+   "member": false,
+   "title": "Build Station to dissolve and liquidate its Spanish subsidiary after continued losses in Europe",
+   "summary": "Build Station (Marketing Home Group for Trading Co.), a Saudi-listed retailer, told Tadawul that its board has resolved to dissolve and liquidate its wholly owned Spanish subsidiary, Illus Illumination, S.L., citing continued operating losses since it was set up and the failure to earn the expected returns from entering European markets (Argaam, 30 Nov). The financial impact will be determined once the liquidation procedures under Spanish law are complete. In a separate statement the company said its managing director and chief executive had signed an agreement on 29 Nov waiving credit balances owed to him by the company and a subsidiary.",
+   "why": "A listed Saudi retailer is pulling back from Europe to its home market, a data point for regional retailers weighing expansion beyond the Gulf.",
+   "article_date": "2026-11-30",
+   "date_basis": "byline",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Argaam",
+     "date": "2026-11-30",
+     "url": "https://www.argaam.com/en/article/articledetail/id/1957716",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-08",
+   "stream": "brand",
+   "type": "opening",
+   "country": "Türkiye",
+   "city": "Istanbul",
+   "entity": "lululemon, Zorlu Center",
+   "company": "lululemon; Fiba Perakende (partner in Türkiye)",
+   "member": false,
+   "title": "lululemon opens at Zorlu Center in Istanbul with its partner Fiba Perakende and plans another Türkiye store in December",
+   "summary": "lululemon has opened a store at Zorlu Center in Istanbul, marked by an opening programme on 20 Nov (Mall Report, 27 Nov). The brand entered Türkiye in May 2025 with Fiba Perakende, whose general manager Batur Can is quoted, and lululemon's senior vice president for EMEA and global franchise, Sarah Clark, says another Türkiye store is being prepared for next month. The store's size was not given.",
+   "why": "A global athleisure brand adding stores in Istanbul's prime malls through a franchise partner is a leasing signal for Türkiye's top centres.",
+   "article_date": "2026-11-27",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Mall Report",
+     "date": "2026-11-27",
+     "url": "https://mallreport.com.tr/fiba-perakende-is-birligiyle-turkiye-pazarina-giris-yapan-lululemon-7-magazasini-zorlu-centerda-aciyor/",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-09",
+   "stream": "ai",
+   "type": "ai",
+   "country": "UAE",
+   "city": "",
+   "entity": "SAP 2026 UAE Engagement Index",
+   "company": "SAP (SAP Engagement Cloud)",
+   "member": false,
+   "title": "SAP survey (vendor data): 47% of UAE consumers have used AI agents that act for them when buying from brands",
+   "summary": "SAP's 2026 UAE Engagement Index, run by Opinium among 1,000 respondents and 600 senior decision-makers in the UAE, finds that 47% of UAE consumers have used AI agents that make decisions and act on their behalf when buying from brands (SAP release, 26 Nov). In the same study, 70% said they value personalised product recommendations and 69% appreciate highly personalised content; the release does not give the fieldwork dates. This is vendor data from SAP's own research.",
+   "why": "A UAE measure, if vendor-sourced, of how far shoppers already let AI agents buy for them, relevant to the watch item on standards for agent-led shopping.",
+   "article_date": "2026-11-26",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "SAP MENA News Center (SAP release)",
+     "date": "2026-11-26",
+     "url": "https://news.sap.com/mena/2026/11/almost-half-of-uae-consumers-have-used-ai-agents-to-make-buying-decisions-on-their-behalf/",
+     "tier": "A"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-10",
+   "stream": "cx",
+   "type": "policy",
+   "country": "Egypt",
+   "city": "",
+   "entity": "Consumer Protection Agency (Egypt)",
+   "company": "Consumer Protection Agency",
+   "member": false,
+   "title": "Egypt's Consumer Protection Agency warns that hiding prices behind 'price on request' or 'price in DM' can bring fines of up to EGP 500,000",
+   "summary": "Egypt's Consumer Protection Agency warned on 16 Nov that sellers in shops, on websites, on social media and on digital platforms must display prices, and that phrases such as 'price on request' or 'price in DM' break the rules already in force (Egyptian Streets, 17 Nov; Sky News Arabia, 18 Nov). Both outlets give fines of up to EGP 500,000 or the value of the goods involved, whichever is greater. Sky News Arabia quotes the agency's head, Ibrahim El-Sigini, and reports that the agency is preparing a proposal for the final selling price to be shown on products from the factory.",
+   "why": "Mall tenants and social-commerce sellers in Egypt face an explicit price-display duty with sizeable fines, as enforcement moves online.",
+   "article_date": "2026-11-17",
+   "date_basis": "url",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Egyptian Streets",
+     "date": "2026-11-17",
+     "url": "https://egyptianstreets.com/2026/11/17/price-in-dm-is-now-illegal-in-egypt-fines-up-to-500k/",
+     "tier": "B"
+    },
+    {
+     "outlet": "Sky News Arabia",
+     "date": "2026-11-18",
+     "url": "https://www.skynewsarabia.com/varieties/1905323-مصر-تشدد-الرقابة-التجار-بسبب-إخفاء-الأسعار",
+     "tier": "B"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-11",
+   "stream": "dest",
+   "type": "pipeline",
+   "country": "Türkiye",
+   "city": "Antalya",
+   "entity": "Shopping centre, Altınkale Mahallesi, Döşemealtı (unnamed)",
+   "company": "MEF Taşımacılık Kiralama Ticaret A.Ş.",
+   "member": false,
+   "title": "MEF Taşımacılık files plans for a shopping centre in Döşemealtı, Antalya",
+   "summary": "MEF Taşımacılık Kiralama Ticaret A.Ş. submitted a project introduction file for a new shopping centre at Altınkale Mahallesi, İncirli Harım Mevkii, in Antalya's Döşemealtı district on 18 Nov 2026, the first step of the environmental impact (ÇED) review (Mall Report, 25 Nov). The plan has two basement floors, a ground floor and two upper floors, with shops, cafés and restaurants, fast-food units, a games hall and covered and open parking. No name, anchor or opening date is given, and the investment, area and store figures appear in this one report only, so they wait for the project file or a second outlet.",
+   "why": "An early filing for a new mall in one of Türkiye's main tourism and growth cities, to follow through the ÇED decision towards a possible directory entry.",
+   "article_date": "2026-11-25",
+   "date_basis": "meta",
+   "confidence": "Medium",
+   "sources": [
+    {
+     "outlet": "Mall Report",
+     "date": "2026-11-25",
+     "url": "https://mallreport.com.tr/antalyaya-28-milyar-tl-degerinde-yeni-avm-geliyor-projeden-ilk-detaylar-mall-reportta/",
+     "tier": "B"
+    }
+   ]
+  }
+ ],
+ "library": [],
+ "watch": [
+  {
+   "item": "Westfield Riyadh (Cenomi)",
+   "note": "Cenomi's chief executive (Argaam, 12 Nov; see 13 Nov): structural works complete, pre-leasing approaching 95% and the operational phase targeted for Q4 2026, in line with Mubasher's 9 Nov copy of the Q3 disclosure; Cenomi's own Q3 deck (in the library 30 Nov) says the same, while its 9 Nov release calls Q4 2026 the 'previously scheduled' timing. H1 release (5 Aug): the 220,000 sqm GLA includes 65,000 sqm of offices; financing raised to SR 2.7 billion. No opening date (checked 30 Nov). Checked 1 Dec: nothing new",
+   "since": "2026-07-16",
+   "basis": "fact",
+   "source": "Argaam, 12 Nov 2026; Mubasher (Q3 disclosure), 9 Nov 2026; Cenomi Q3 2026 release (9 Nov) and earnings presentation (Nov 2026)"
+  },
+  {
+   "item": "Westfield Jeddah (Cenomi)",
+   "note": "Operational phase since 30 Jul. Cenomi's chief executive (Argaam, 12 Nov; see 13 Nov) gives Q3 revenue of SAR 20.4m and pre-leasing close to 97%, agreeing with Mubasher's 9 Nov copy of the Q3 disclosure, and says the focus is on completing tenant fit-outs and opening stores; Cenomi's Q3 deck (in the library 30 Nov) lists the grand opening among its Q4 milestones without a date. Stores are opening: Footwear Magazine (29 Nov, an unfamiliar outlet) reports On's first Jeddah store there, citing On's 23 Nov announcement, and the mall's store directory lists On. No grand-opening date yet (checked 30 Nov). Cenomi's SAR 104.3m facilities management contract for the mall runs from Q4 2026 (Argaam, 26 Oct)",
+   "since": "2026-10-16",
+   "basis": "fact",
+   "source": "Argaam, 12 Nov 2026; Mubasher (Cenomi Q3 disclosure), 9 Nov 2026; Cenomi Q3 2026 earnings presentation, Nov 2026"
+  },
+  {
+   "item": "Aventura Mall (Mabanee, Kuwait)",
+   "note": "Opened to visitors on Sunday 15 Nov (Al-Anba, 16 Nov; see 16 Nov). Alshaya opened 15 stores for the official opening, and the readable copy of its release names nine, among them H&M, Boots and Shake Shack (Alshaya, 15 Nov; see 17 Nov). Next: which GLA Mabanee prints (103k sqm and 343 units in its Q3 2026 investor presentation and about 103,000 sqm in Al-Anba, against 108,297 sqm in its 2025 annual report), the anchors, Alshaya's other six stores and Ulta Beauty. Primark's second Kuwait store opens there early in 2027 (Alshaya, 21 Oct)",
+   "since": "2026-10-16",
+   "basis": "fact",
+   "source": "Al-Anba, 16 Nov 2026; Mabanee Q3 2026 investor presentation, Nov 2026; Alshaya release, 15 Nov 2026"
+  },
+  {
+   "item": "Primark rollout (Alshaya)",
+   "note": "First Qatar store opened at Doha Festival City on 21 Oct, eight days early (Alshaya, 21 Oct). Next: Villaggio Mall (second Qatar store) and Aventura Mall (second Kuwait store) early 2027, and the first Saudi store, at The Avenues Riyadh, in March 2027; Mabanee's Q3 call (4 Nov; see 16 Nov) confirms The Avenues Riyadh opens on 27 March 2027, and Aventura Mall opened on 15 Nov (Al-Anba, 16 Nov). Mall of the Emirates second floor due Nov 2026, with no Tier A or B report of its opening by 30 Nov",
+   "since": "2026-09-07",
+   "basis": "fact",
+   "source": "Alshaya, 21 Oct 2026; Mabanee Q3 2026 call, 4 Nov 2026; Al-Anba, 16 Nov 2026"
+  },
+  {
+   "item": "Saadiyat Grove (Aldar)",
+   "note": "Q4 2026 opening date and GLA (none published by 30 Nov; kept open although there has been no news since 27 Oct, because the Q4 2026 opening falls due within weeks); Aldar's nine-month release (27 Oct, in the library 6 Nov) says it is 84% pre-leased and already contributing through lease handovers. Checked 1 Dec: nothing new",
+   "since": "2026-09-18",
+   "basis": "fact",
+   "source": "Aldar nine-month 2026 release, 27 Oct 2026"
+  },
+  {
+   "item": "Multaqa AlMadinah (KEC)",
+   "note": "Phase 1 (mall, Hilton hotel tower and residences) still has no named opening date. KEC's CFO (Argaam, 13 Nov; see 17 Nov) expects two KEC shopping centres, one on King Abdulaziz Road and one next to the train station, to start trading in 2027, one by the end of Q2 2027, and targets the Hilton residences for the end of Q2 or start of Q3 2027: confirm whether these are Multaqa AlMadinah and Madinah Gate. KEC's Q3 results (Argaam, 8 Nov) credit a newly opened hotel without naming it. Brilliant's 'Wasat Al Madinah' (70,000 sqm, 2023 Q4) is probably the same scheme (Friday check, 23 Oct); KEC to confirm before the entries are merged. KEC's 8 Sep MoU with Kaden Investment for 'Multaqa Al Madinah 2' (about 1,527 homes and about 31,108 sqm of net leasable commercial and office space, about SAR 2.5bn) lists no mall. KEC's release for Retail Congress MENA (Oct 2025, read 13 Nov) gives Multaqa Almadinah 72,000 sqm of retail GLA, a 390-key Hilton hotel and 66 Hilton-branded residences. Shareholders approved renaming KEC Al-Jiwar Economic City on 15 Nov (Argaam, 16 Nov; see 17 Nov); the official English name is still to come (checked 24 Nov)",
+   "since": "2026-10-16",
+   "basis": "fact",
+   "source": "Argaam, 13 and 16 Nov 2026; KEC Tadawul disclosure (Mubasher copy), 8 Sep 2026"
+  },
+  {
+   "item": "The Avenues Khobar (Mabanee)",
+   "note": "Mabanee's Q3 2026 call (4 Nov; see 16 Nov) puts the project at 60% completion and on plan but gives no opening date; its Q3 2026 investor presentation gives 168k of mall GLA and 700 units, with H1 2028 on the asset slide and H2 2027 on the project timeline. The 2025 annual report (in the library, 4 Nov) gave 167,535 sqm and both Q3 2027 and Q1 2028: confirm which date holds",
+   "since": "2026-10-16",
+   "basis": "fact",
+   "source": "Mabanee Q3 2026 call transcript and investor presentation, Nov 2026; Mabanee 2025 annual report"
+  },
+  {
+   "item": "Merkez Ankara AVM",
+   "note": "Exact opening date, owner, operator, GLA and anchors (Pasifik GYO / KAP). The mall's own news page lists tenant openings on 20 Oct (The Burger Shop), 22 Oct (JYSK) and 13 Nov (Sele Restaurant) but gives no formal opening date (checked 24 Nov); Mall Report's 23 Oct item covers only the opening-festival concerts",
+   "since": "2026-10-11",
+   "basis": "fact",
+   "source": "Mall Report, 23 Oct 2026; Merkez Ankara AVM news page, 13 Nov 2026"
+  },
+  {
+   "item": "Saudi security situation: flights, events and mall trading",
+   "note": "King Khalid International, Riyadh, resumed operations on 17 Oct after the 10 Oct attack, with each flight still needing GACA permission (Gulf Business, 20 Oct). Suspensions reported on 20 Oct: Etihad Riyadh and Dammam, Air India and IndiGo to 24 Oct; Akasa Air to 27 Oct; Air France-KLM Riyadh to 7 Nov; Lufthansa Group to 18 Nov; Philippine Airlines to 29 Nov; Cathay Pacific to 31 Jan 2027; Delta's Atlanta-Riyadh flights to March 2027; Qatar Airways' Riyadh and Dammam flights and Gulf Air's Riyadh services have no restart date. Malaysia Airlines resumed Jeddah and Madinah on 18 Oct. FII10, the Saudi Retail Forum and Intersec Saudi Arabia have moved to 2027; the FII Institute has set 25 to 28 Oct 2027 for FII10 (Arabian Business, 12 Nov; see 13 Nov) and Riyadh Fashion Week was postponed on 14 Oct (Arab News). Kingdom Centre has moved its office tenants to remote working while its mall stays open (AFP, 18 Oct). Riyadh Season was due to open on 21 Oct; no dated report of the opening had been found by 2 Nov. Check effects on Riyadh mall trading, Westfield Riyadh's Q4 opening and travel to RCM Jeddah (7 to 8 Dec). Nahdi Medical cut its 2026 profit forecast on 29 Oct, citing geopolitical pressures. Nothing found by 4 Nov on Riyadh mall trading or on travel to RCM Jeddah. The National (23 Nov): some flights to Jeddah have resumed (Etihad, PIA, some Emirates flights, and Qatar Airways and Oman Air at reduced frequency); Etihad and SalamAir suspend Riyadh and Dammam to 30 Nov, IndiGo and Akasa their Saudi flights to 30 Nov, KLM Riyadh and Dammam to 27 Dec, Lufthansa Group Riyadh to 7 Jan and Cathay Pacific Riyadh to 31 Jan 2027; British Airways has dropped London to Jeddah and Scoot's Singapore to Jeddah is suspended to 28 Feb 2027. Check travel to RCM Jeddah (7 to 8 Dec) as schedules change. New: Houthi attacks hit towers in Riyadh's King Abdullah Financial District on 19 Nov (material damage to several floors and nearby buildings, no casualties, Civil Defense via Sabq, 19 Nov) and on 24 Nov (11 injured, Saudi Civil Defense via Arab News, 24 Nov); The New Arab (24 Nov) also reports a strike on Aramco's Riyadh building on 8 Nov. None of these reports mentions shops or malls. A Peninsula headline of 29 Nov reports more missiles intercepted over Riyadh and the Eastern Province; its article was not read (checked 30 Nov)",
+   "since": "2026-10-16",
+   "basis": "fact",
+   "source": "Gulf Business, 20 Oct 2026; AFP, 18 Oct 2026; Arabian Business, 12 Nov 2026; The National, 23 Nov 2026; Sabq, 19 Nov 2026; Arab News, 24 Nov 2026"
+  },
+  {
+   "item": "Q3 2026 results season",
+   "note": "Reported so far: Aldar on 27 Oct (see 28 Oct), Jabal Omar on 1 Nov (see 2 Nov), Emaar The Economic City on 1 Nov and Seef Properties on 4 Nov (both see 5 Nov), Mabanee on 4 Nov (its own call transcript confirms the figures Al-Anba gave on 11 Nov; see 16 Nov), Emaar Properties on 5 Nov (see 6 Nov), Lulu Retail on 6 Nov (see 9 Nov; Lulu's own release, needed to confirm Khaleej Times' figures, was still not on its results page on 30 Nov), Knowledge Economic City on 8 Nov and Cenomi Centers on 9 Nov (both see 10 Nov), AFG Retail, formerly Cenomi Retail (see 11 Nov), Abdullah Al Othaim Markets on 10 Nov (Argaam and Al Eqtisadiah agree; see 17 Nov), Spinneys on 12 Nov (see 16 Nov) and talabat on 13 Nov (see 19 Nov); the Q3 presentations of Americana (28 Oct) and Nahdi Medical (29 Oct) are in the library (see 20 Nov). A Reuters brief quoted by an aggregator (14 Nov) gives Tamdeen Real Estate a Q3 profit of KD 5.8m: still no Boursa Kuwait disclosure or second outlet on 30 Nov. UDC published its Q3 2026 results release on 26 Oct (UDC press releases, read 18 Nov), but the page does not say whether its profit figure covers the quarter or the nine months: confirm on its QSE statements. No Q3 results found for Al Othaim Investment or Hamat (checked 24 Nov); Cenomi's own Q3 release, deck and statements are now on its results page (in the library 30 Nov)",
+   "since": "2026-10-14",
+   "basis": "fact",
+   "source": "Argaam, 5 and 10 Nov 2026; Al Eqtisadiah, 10 Nov 2026; Mabanee Q3 2026 call, 4 Nov 2026; Spinneys, 12 Nov 2026; talabat, 13 Nov 2026; UDC release, 26 Oct 2026"
+  },
+  {
+   "item": "Q3 2026 market reports",
+   "note": "Out so far: ValuStrat's Dubai Q3 2026 review (in the library, 23 Oct), CBRE's UAE Q3 2026 review (3 Nov; see 9 Nov) and JLL's UAE retail page for Q3 2026 (5 Nov; see 13 Nov; its PDF is still Q2), plus Savills' Dubai and Abu Dhabi residential and Cushman & Wakefield Core's Dubai and Abu Dhabi office and residential Q3 reports. Still awaited on 30 Nov: Q3 2026 retail editions from Knight Frank, Cushman & Wakefield (its UAE MarketBeats page lists only Q3 office and residential reports), Colliers and Savills, the PDF of JLL's Saudi retail report (its web page carries Q3 2026 commentary dated 12 Nov; see 20 Nov) CBRE's Saudi review (only Q2 found) and ValuStrat's Qatar and Saudi reviews; JLL's Cairo page now carries Q3 2026 figures (dated 17 Nov), while its download still serves the Q2 PDF already in the library. Cushman & Wakefield announced Main Streets Across the World 2026 on 17 Nov, but its report page still showed the 2025 edition on 23 Nov",
+   "since": "2026-10-14",
+   "basis": "assumption"
+  },
+  {
+   "item": "Dubai Shopping Festival 2026-27",
+   "note": "Runs 4 Dec 2026 to 17 Jan 2027. The full programme came out on 23 Nov (see 30 Nov): more than 1,000 brands across over 4,000 outlets, mall events at Dubai Festival City Mall, City Walk and City Centre Mirdif, and the light show twice nightly from 4 Dec (the 10 Nov report, see 11 Nov, gave 5 Dec). Per-mall promotions and prize draws are still to be detailed: record them when DFRE publishes them",
+   "since": "2026-10-20",
+   "basis": "fact",
+   "source": "Dubai Media Office, 23 Nov 2026; Khaleej Times, 10 Nov 2026"
+  },
+  {
+   "item": "Standards for agent-led shopping",
+   "note": "No GCC bank, payment network or retailer had set rules to admit or block outside AI shopping agents by 1 Dec. New: SAP's 2026 UAE Engagement Index (vendor data) finds that 47% of UAE consumers have used AI agents that act for them when buying from brands (SAP, 26 Nov; see 1 Dec). New: Adobe says growth in AI-driven traffic to US retail sites reached 163% year on year on Thanksgiving Day (Adobe, see 30 Nov). New: Meta's Muse went live in the UK on 24 Nov with Sainsbury's, Marks & Spencer, Ocado Retail and other connector partners, checking out through Stripe's Link or Shop Pay with the user's approval (Retail Insight Network, 24 Nov), and Fortune reports that Amazon and Meta are discussing an end to Amazon's September block on Muse, with advertising and search results the key issues (Fortune, 25 Nov; see 26 Nov). New: Bain's study of AI shopping answers finds shoppers trust retailers' own assistants (21%) nearly twice as much as third-party ones (12%), and that only 27 of the 100 largest US retailers have one (Bain, 20 Nov; see 25 Nov). New: Amazon.ae has brought its Alexa for Shopping assistant, in beta for UAE customers, into its White Friday sale; the report does not say it can complete purchases (Gulf Business, 19 Nov; see 23 Nov). Also: Visa has opened Agentic Ready to merchants, acquirers and payment providers with more than 140 participants, after nine UAE banks and fintechs joined its issuer phase in May (Visa, 17 Nov; see 20 Nov). Also: the EU's proposed Digital Fairness Act (11 Nov) would give consumers a right to human customer service, and Sourcing Journal (16 Nov) reports that it would let shoppers who buy through AI agents set and change the agents' key parameters (see 19 Nov). Also: Daydream's stylist agent can complete purchases through one-click checkout, without the report saying how each purchase is approved (TechCrunch, 17 Nov; see 18 Nov). Also: OpenAI's ChatGPT Wallet lets its dots agents complete purchases with tokenised cards and Face ID or fingerprint approval for each purchase, first for some US Pro subscribers, and OpenAI published a Commerce Partner Playbook for retailers (TechCrunch, 13 Nov; see 16 Nov). Also: OpenAI's Businesses in ChatGPT lets companies claim their profiles and add product feeds, with Business Agents first for US online sellers (Reuters, 10 Nov; see 12 Nov). Also: CrediMax and Mastercard will explore agentic commerce for Bahrain merchants, starting with Mastercard's Agent Suite for Merchants (Mastercard, 4 Nov; see 10 Nov), and Zalando launched an agent that buys from other retailers inside its app (Reuters, 3 Nov; see 10 Nov). Earlier context: American Express's Intent Intelligence framework (13 Oct), Meta and Sierra's Personal Agent Protocol (14 Oct), Amazon and eBay blocking agents (16 Oct), Walmart's Agent Gateway (21 Oct), US banks restricting third-party agents (23 Oct), BCG's survey of large retailers (21 Oct, see 28 Oct), PYMNTS and Visa on UAE merchants' readiness (26 Oct), Meta's Muse (28 Oct), Home Depot's rules for agents (29 Oct), Retail Dive's holiday survey round-up (3 Nov), and Amazon's Alexa for Shopping for outside merchants (4 Nov) and text-to-shop test (6 Nov)",
+   "since": "2026-10-20",
+   "basis": "fact",
+   "source": "Fortune, 25 Nov 2026; Retail Insight Network, 24 Nov 2026; Bain & Company, 20 Nov 2026; Gulf Business, 19 Nov 2026; Visa, 17 Nov 2026; European Commission, 11 Nov 2026; Sourcing Journal, 16 Nov 2026; TechCrunch, 13 and 17 Nov 2026; Reuters, 10 Nov 2026; Mastercard, 4 Nov 2026"
+  },
+  {
+   "item": "Mall of Dhahran (Cenomi lawsuit and handover)",
+   "note": "The owner may appeal the 21 Oct ruling within 30 days of receiving the judgment; no appeal or operator news by 30 Nov. Cenomi's Q3 disclosure (Mubasher copy, 9 Nov) carries an auditor's emphasis of matter on legal claims filed by a counterparty (note 22) without naming the mall. Confirm who runs the mall after Cenomi's April 2026 handover, and its GLA and opening year, for the sheet 10 decision",
+   "since": "2026-10-23",
+   "basis": "fact",
+   "source": "Argaam, 22 Oct 2026"
+  },
+  {
+   "item": "Skylight Mall and Al Khail Avenue (Dubai Retail)",
+   "note": "CBRE's Q3 2026 review (3 Nov; see 9 Nov) calls it 'Skylight Mall (formerly Al Khail Avenue)', due for handover in 2027 with approximately 111,000 sqm GLA, against 1.3 million sq ft at the 6 Oct 2026 announcement and 1.2 million sq ft for Al Khail Avenue (Dubai Holding, Sep 2025): confirm the GLA and the owner with Dubai Holding. Nothing new (checked 24 Nov)",
+   "since": "2026-10-23",
+   "basis": "fact",
+   "source": "CBRE UAE Q3 2026 review, 3 Nov 2026"
+  },
+  {
+   "item": "Saudi utility tariffs and the Nitaqat pay floor",
+   "note": "Commercial electricity and water rates from 1 Jan 2027 (Saudi Energy Company and National Water Company tariff tables), the exact start dates of the SAR 5,000 and SAR 6,000 Nitaqat thresholds (Ministry of Human Resources and Social Development), and any Tadawul disclosure on the impact by Cenomi Centers, Al Othaim or other mall owners and retailers. Abdullah Al Othaim Markets puts the cost at about 0.5% of revenue a year from Q1 2027 (Tadawul, 29 Oct). Leejam Sports puts the effect at 1.5-2% of its cost of revenue and Alsaif Gallery at about 0.3% (Argaam, 5 Nov). Nahdi Medical puts it at nearly 0.5% of revenue from Q1 2027 (Tadawul statement reported by Argaam and Mubasher, 24 Nov; see 25 Nov). No impact disclosure from a mall owner seen by 25 Nov",
+   "since": "2026-10-28",
+   "basis": "fact",
+   "source": "Abdullah Al Othaim Markets (Tadawul), 29 Oct 2026; Argaam, 5 Nov 2026; Argaam and Mubasher, 24 Nov 2026"
+  },
+  {
+   "item": "Al Khobar Downtown Mall (Saudi Downtown Company / Cenomi)",
+   "note": "Mall name, GLA (Arab News alone: about 110,000 sqm GLA within 152,000 sqm built-up area) and opening year; confirm against Cenomi's June 2026 Tadawul disclosure (Argaam's 1 Apr 2026 report of the agreements gives no name, GLA or built-up area; nothing new found on 24 Nov)",
+   "since": "2026-11-03",
+   "basis": "fact",
+   "source": "Arab News, 2 Nov 2026"
+  },
+  {
+   "item": "Magrabi Retail and Dubai Optical",
+   "note": "Completion after UAE Ministry of Economy merger clearance (none reported by 26 Nov), and what happens to the four Optivision stores. Checked 1 Dec: nothing new",
+   "since": "2026-11-03",
+   "basis": "fact",
+   "source": "Khaleej Times, 2 Nov 2026"
+  },
+  {
+   "item": "M&S Foodhalls, UAE (Al-Futtaim)",
+   "note": "Dubai Festival City Foodhall opening day in December (not in any readable source by 24 Nov: Arabian Business and Time Out Dubai headlines say the date is confirmed, but neither page could be read, and M&S's release of 2 Nov gives December 2026 and 15,327 sq ft); the other four large-format UAE Foodhall sites planned over 12 months are not yet named. Checked 1 Dec: nothing new",
+   "since": "2026-11-03",
+   "basis": "fact",
+   "source": "Marks & Spencer, 2 Nov 2026"
+  },
+  {
+   "item": "Sarit Centre and Galleria Mall, Nairobi",
+   "note": "Owner, opening year and GLA of each mall for the sheet 10 check; any further Sports Direct stores in Kenya (Hudson Group plans to expand the brand across Africa)",
+   "since": "2026-11-04",
+   "basis": "fact",
+   "source": "Hudson Group, 2 Nov 2026"
+  },
+  {
+   "item": "Riyadh joint land investment, Zaid bin Asim Street",
+   "note": "Bidders and the chosen mix of uses once submissions close on 3 Feb 2027; whether a retail centre is part of the 30,000 sqm scheme",
+   "since": "2026-11-04",
+   "basis": "fact",
+   "source": "Argaam, 3 Nov 2026"
+  },
+  {
+   "item": "Saudi consumer spending (SAMA)",
+   "note": "Argaam (3 Nov), citing SAMA: September 2026 consumer spending SAR 138.1bn, up 7% year on year; point-of-sale spending about SAR 60.8bn, up 4%; e-commerce through Mada SAR 37.3bn, up 28%; cash withdrawals about SAR 40bn, down about 5%. Single source so far; use once SAMA or a second outlet confirms. New: Argaam (30 Nov), analysing SAMA point-of-sale data, gives Q3 2026 transactions up 10.6% and value up 5.4% year on year, with the average transaction down 4.7% to SAR 57.55 (single source; confirm against SAMA)",
+   "since": "2026-11-04",
+   "basis": "fact",
+   "source": "Argaam, 3 Nov 2026 (single source); Argaam, 30 Nov 2026 (single source)"
+  },
+  {
+   "item": "Pier 1890, Manama (Edamah and Kanoo)",
+   "note": "Retail and F&B GLA, investment, operator and completion date of the waterfront destination announced on 4 Nov",
+   "since": "2026-11-05",
+   "basis": "fact",
+   "source": "GDN, 4 Nov 2026"
+  },
+  {
+   "item": "Uptown Place, Uptown Dubai (DMCC)",
+   "note": "Waitrose, run in the UAE by Spinneys, will open a store of more than 5,000 sq ft with a food-to-go deli; DMCC has not given its opening date, and Waitrose now has 17 UAE locations (Arabian Business, 9 Nov). Next: further tenants for the 82,000 sq ft, 18-unit retail podium; opening Q1 2028. The Atrium in Uptown Tower is a separate dining podium that is already trading (see 6 Nov)",
+   "since": "2026-11-05",
+   "basis": "fact",
+   "source": "Arabian Business, 9 Nov 2026"
+  },
+  {
+   "item": "nol-Jaywan cards (RTA, Dubai)",
+   "note": "Businesses that will accept the cards, general availability after the November pilot, and whether existing nol cards must be replaced (nothing new by 24 Nov)",
+   "since": "2026-11-06",
+   "basis": "fact",
+   "source": "Khaleej Times, 4 Nov 2026"
+  },
+  {
+   "item": "Ulta Beauty, Dubai Hills Mall (Alshaya)",
+   "note": "Alshaya's third UAE Ulta Beauty store is reported open in early November (a Zawya release and Harper's Bazaar Arabia), but neither page, nor Alshaya's media centre, could be read on 6, 9, 10 or 16 Nov, and no other readable report was found on 19, 20, 23 or 24 Nov: confirm the date from Alshaya or a news outlet. In Qatar, Al Rai (1 Nov) alone reports the first store open at Doha Festival City on 29 Oct and a second due at Villaggio Mall on 25 Nov",
+   "since": "2026-11-06",
+   "basis": "assumption"
+  },
+  {
+   "item": "Elya Center AVM, Ankara",
+   "note": "Opening date, GLA and anchors; Mall Report alone gives 55,000 sq m leasable within 120,000 sq m closed area (6 Nov), with XL Gross the only anchor named",
+   "since": "2026-11-09",
+   "basis": "fact",
+   "source": "Mall Report, 6 Nov 2026"
+  },
+  {
+   "item": "Al-Andalus Mall expansion (Jadat Al-Andalus)",
+   "note": "GLA and opening date of the fully leased expansion; confirm the 18% Q3 retail revenue rise against Alandalus Property's Q3 filing (Argaam interview, 8 Nov); nothing new on Argaam (checked 24 Nov)",
+   "since": "2026-11-09",
+   "basis": "fact",
+   "source": "Argaam, 8 Nov 2026"
+  },
+  {
+   "item": "FAB Group (DEAL Holdings)",
+   "note": "Mall or community-centre sites for the 25 planned UAE outlets, the second UAE location (announcement targeted for Q1 2027) and its Saudi plans",
+   "since": "2026-11-10",
+   "basis": "fact",
+   "source": "Retail ME, 9 Nov 2026"
+  },
+  {
+   "item": "Korea Town by Boutiqaat",
+   "note": "Opening dates and unit sizes of the Mall of Qatar and Place Vendôme stores, and the further GCC openings promised in the 2 Nov release",
+   "since": "2026-11-10",
+   "basis": "fact",
+   "source": "Boutiqaat Group release, 2 Nov 2026"
+  },
+  {
+   "item": "Palm Springs (Nakheel)",
+   "note": "Size, format and timing of the retail destinations in the 3.8 million sq m community for about 50,000 residents next to Palm Jebel Ali; Nakheel gave no value or timeline at the 10 Nov launch",
+   "since": "2026-11-11",
+   "basis": "fact",
+   "source": "The National, 10 Nov 2026"
+  },
+  {
+   "item": "Al Misfalah Park, Makkah (Makkah Construction)",
+   "note": "Name, concept, any shopping-centre component and its GLA, the site handover date (the 25-year term runs from handover) and the development timeline; the lease covers a site of approximately 109,000 sq m at approximately SAR 25.8m a year (checked 12 Nov)",
+   "since": "2026-11-12",
+   "basis": "fact",
+   "source": "Argaam; Arab News, 11 Nov 2026"
+  },
+  {
+   "item": "Essential Goods Prices Platform (UAE Ministry of Economy and Tourism)",
+   "note": "Whether delivery charges, online promotions and membership discounts count in basket comparisons, which online retailers follow Amazon.ae, and the platform's coverage: Gulf News (11 Nov) gives 33 product categories across 12 major physical retail outlets plus Amazon.ae, against 8,343 products across 13 retailers and 525 outlets in Khaleej Times (5 Aug). Single source for the new figures: confirm with the Ministry or WAM (the Ministry's release page gave a server error and the WAM page showed no text on 13 Nov)",
+   "since": "2026-11-12",
+   "basis": "fact",
+   "source": "Gulf News, 11 Nov 2026"
+  },
+  {
+   "item": "Hyper Panda, Al Hamdaniyah, Jeddah (SEDCO Capital REIT Fund)",
+   "note": "Argaam (12 Nov) reports a sale price of SAR 47 million excluding transaction tax and fees, against a SAR 37 million book value at 30 June 2026 and a SAR 39.3 million purchase price in April 2018: single source, so confirm on the fund manager's Saudi Exchange disclosure; also the buyer and completion (no fund-manager disclosure found by 24 Nov)",
+   "since": "2026-11-13",
+   "basis": "fact",
+   "source": "Argaam, 12 Nov 2026 (single source)"
+  },
+  {
+   "item": "Shukran data incident (Landmark Group)",
+   "note": "How many members and which markets were affected, when the access took place and what the investigation finds (none disclosed by 24 Nov; The National's analysis of 15 Nov adds nothing new); any statement from a regulator. The National (11 Nov) adds that names, contact details and dates of birth were accessed, that card details are not stored on the affected system, and that Landmark has told the relevant statutory and law-enforcement authorities. Checked 1 Dec: nothing new",
+   "since": "2026-11-13",
+   "basis": "fact",
+   "source": "Gulf News, 11 Nov 2026; The National, 11 Nov 2026"
+  },
+  {
+   "item": "Saudi Consumer Protection Law",
+   "note": "Published in Umm Al-Qura on 27 Nov (see 30 Nov), so it takes effect 180 days later, with up to a year after that for businesses to comply (Al Watan). Next: the Ministry of Commerce's implementing rules on payment-method fees, reviews, cancellations and warranties (Cabinet approval on 10 Nov; see 16 Nov)",
+   "since": "2026-11-16",
+   "basis": "fact",
+   "source": "Ajel and Al Watan, 27 Nov 2026; Asharq Al-Awsat, 11 Nov 2026"
+  },
+  {
+   "item": "Spinneys in Kuwait and the Philippines",
+   "note": "First stores expected in Q1 2027 (Spinneys Q3 release, 12 Nov; see 16 Nov): sites, malls, formats and the Kuwait joint-venture partner are not yet named in the Q3 release. An undated Arabian Business page names Alshaya as the Kuwait partner, with Spinneys holding 51% and 10 stores planned; a search result for The National's report of the joint venture is URL-dated 22 Aug 2025 (not read), so the page is most likely the 2025 announcement: check it against Spinneys' DFM disclosures (seen 26 Nov)",
+   "since": "2026-11-16",
+   "basis": "fact",
+   "source": "Spinneys Q3 2026 press release, 12 Nov 2026; Arabian Business, 14 Nov 2026"
+  },
+  {
+   "item": "ARRIVA, New Obour City (MHD Developments)",
+   "note": "Area (7,700 sq m in Daily News Egypt only), unit count, sale or lease model and delivery date before any directory listing (see 16 Nov)",
+   "since": "2026-11-16",
+   "basis": "fact",
+   "source": "Daily News Egypt, 15 Nov 2026 (single source)"
+  },
+  {
+   "item": "Caspi Yards, Baku (Avant Group)",
+   "note": "Number, size, format and timing of the shopping centres in the scheme; none given at the first-phase sales launch (see 16 Nov)",
+   "since": "2026-11-16",
+   "basis": "fact",
+   "source": "Trend, 13 Nov 2026"
+  },
+  {
+   "item": "Crate&Barrel, The Dubai Mall",
+   "note": "A release dated 13 Nov says Crate&Barrel has enlarged its Dubai Mall store, but the Zawya original is robots-blocked and only unofficial copies could be read: confirm the size, reopening date and franchise holder before any listing note (checked 20 Nov: still no readable Tier A or B copy)",
+   "since": "2026-11-16",
+   "basis": "assumption"
+  },
+  {
+   "item": "Majid Al Futtaim in Egypt",
+   "note": "Targets the chief executive gave on 16 Nov rest on one outlet each: doubling business volume in Egypt within five years (Amwal Al Ghad), and about USD 1bn a year of revenue from Egypt within five years plus exports of USD 200m to 250m a year in the short term (Asharq Business); Amwal Al Ghad also puts trade on the DP World route at about USD 10m a year, while Gulf News says no shipment target was disclosed. Watch for MAF's own release and any named mall or store projects (see 17 Nov)",
+   "since": "2026-11-17",
+   "basis": "fact",
+   "source": "Amwal Al Ghad, 16 Nov 2026; Asharq Business, 16 Nov 2026; Gulf News, 16 Nov 2026"
+  },
+  {
+   "item": "STEEP Mall, Sheikh Zayed City (Civilia Developments)",
+   "note": "Figures in Amwal Al Ghad only (8 Nov): about EGP 2bn of targeted construction investment, a 5,612 sq m plot, 4,800 sq m of commercial and entertainment space, about 4,000 sq m of offices and more than 2,500 sq m of medical space; confirm them, the delivery date and the sale or lease model with Civilia or a second outlet (see 17 Nov)",
+   "since": "2026-11-17",
+   "basis": "fact",
+   "source": "Amwal Al Ghad, 8 Nov 2026 (single source)"
+  },
+  {
+   "item": "YES Point Bornova, Izmir (YES Oto; Esas Gayrimenkul)",
+   "note": "Confirm the new name, owner, takeover date and manager with Esas Gayrimenkul or a second outlet before the listing changes; occupancy said to have risen from 75.4% to 92.6% since July (AVM Dergi only; see 17 Nov)",
+   "since": "2026-11-17",
+   "basis": "fact",
+   "source": "AVM Dergi, 16 Nov 2026 (single source)"
+  },
+  {
+   "item": "Dar Global mixed-use development, Jeddah",
+   "note": "Project name, site, land area, any retail component and launch date (none in the 16 Nov release); further Saudi land acquisitions 'to be announced shortly' under a programme of up to SAR 4bn (see 17 Nov)",
+   "since": "2026-11-17",
+   "basis": "fact",
+   "source": "Dar Global release, 16 Nov 2026; The National, 16 Nov 2026"
+  },
+  {
+   "item": "İstanbul AVM, İstanbul Finans Merkezi",
+   "note": "Official name, operator, opening date (24 Sep per Timeturk), GLA (100,000 m² and more than 300 units per Timeturk only) and anchors; tenants so far: MANGO (Oct), MediaMarkt (6 Nov), the first ZEISS Vision Center in Türkiye (17 Nov; see 18 Nov) and Beymen, about 2,000 m² on two floors (Anadolu Agency and DHA, 27 Nov; see 1 Dec). DHA and Mall Report call the mall İstanbul Alışveriş Merkezi (İAM), and Beymen's slogan points to the Finance Centre, but no report names the district or the owner (checked 1 Dec)",
+   "since": "2026-11-18",
+   "basis": "fact",
+   "source": "Timeturk, 25 Sep 2026; Mall Report, 17 Nov 2026; Anadolu Agency, 27 Nov 2026"
+  },
+  {
+   "item": "Asia Park, Astana (Arcada Group)",
+   "note": "Scope, timing and GLA effect of the reconstruction adding a business centre and offices (Kursiv, 17 Nov; see 18 Nov); Kursiv's year-earlier comparison for January to September 2025 is single source",
+   "since": "2026-11-18",
+   "basis": "fact",
+   "source": "Kursiv, 17 Nov 2026"
+  },
+  {
+   "item": "06 Mall façade screen and Al Mamsha smartboards (Alef Group, CITIX MENA)",
+   "note": "Screen size, go-live date and first advertisers; Al Mamsha's size is given only by Campaign Middle East (see 18 Nov)",
+   "since": "2026-11-18",
+   "basis": "fact",
+   "source": "Campaign Middle East, 17 Nov 2026"
+  },
+  {
+   "item": "Lulu in Egypt",
+   "note": "The new Egypt projects Lulu's chairman says are in the pipeline: sites, malls, formats and dates, and Lulu's Egypt store count (none given at the Obour City opening; see 18 Nov)",
+   "since": "2026-11-18",
+   "basis": "fact",
+   "source": "Amwal Al Ghad, 16 Nov 2026; Daily News Egypt, 17 Nov 2026"
+  },
+  {
+   "item": "AYD Shopping Economy Summit, Istanbul (8 Dec)",
+   "note": "Akademetre Research's Gen Z and Gen Alpha study, first presented on 8 Dec, and the AYD No. 1 Brands winners (see 18 Nov)",
+   "since": "2026-11-18",
+   "basis": "fact",
+   "source": "Mall Report, 17 Nov 2026; AVM Dergi, 17 Nov 2026"
+  },
+  {
+   "item": "Mall of the Emirates AED 5bn expansion (Majid Al Futtaim)",
+   "note": "Capacity and contractor of the AED 260m staff parking facility due December 2027 (MAF release dated 18 Nov; see 19 Nov), and the expansion's phasing, new GLA and store count. Gulf News places the facility next to The Dubai Mall, MAF next to Mall of the Emirates. Primark's second-floor extension there is tracked under the Primark rollout",
+   "since": "2026-11-19",
+   "basis": "fact",
+   "source": "Majid Al Futtaim release, 18 Nov 2026; Gulf News, 18 Nov 2026"
+  },
+  {
+   "item": "City AI Agent (Government of Dubai)",
+   "note": "Launch date, the services it will cover and how residents reach it (none given at the 18 Nov approval; see 19 Nov; nothing new by 30 Nov). The federal Mira assistant unveiled on 23 Nov (see 24 Nov) is a separate project. Gulf News alone says Digital Dubai has deployed more than 90 AI applications across 20 government entities: confirm with Digital Dubai before quoting it",
+   "since": "2026-11-19",
+   "basis": "fact",
+   "source": "Dubai Media Office, 18 Nov 2026"
+  },
+  {
+   "item": "Souq Sharq, Kuwait City (United Real Estate Company PPP)",
+   "note": "Tier A confirmation of the closure and of URC's contract (URC's Boursa Kuwait disclosures, KAPP or KUNA), the refurbished mall's leasable area and its reopening date (none announced). Tenants had to leave by 31 Jan 2026 and URC won the 15-year PPP in February 2026 (see 20 Nov)",
+   "since": "2026-11-20",
+   "basis": "fact",
+   "source": "Arab Times, 6 Nov 2025; MEED, 26 Feb 2026; Kuwait Times, 6 Aug 2026"
+  },
+  {
+   "item": "Gap, Banana Republic and Athleta stores in the GCC (Chalhoub Group)",
+   "note": "First store sites and malls for the 2027 rollout, and Athleta's launch date and channel in the UAE (none given; see 20 Nov)",
+   "since": "2026-11-20",
+   "basis": "fact",
+   "source": "Gulf Business, 5 Nov 2026; The National, 12 Nov 2026"
+  },
+  {
+   "item": "Dunkin' in Kazakhstan (SGK Partners)",
+   "note": "Number of restaurants, cities and any mall sites after the first Almaty opening of 12 Nov (none given; see 20 Nov)",
+   "since": "2026-11-20",
+   "basis": "fact",
+   "source": "Kursiv, 13 Nov 2026; Forbes Kazakhstan, 13 Nov 2026"
+  },
+  {
+   "item": "NEVERA, west Cairo (Hassan Allam Holding)",
+   "note": "Size, phasing and leasing model of the shopping districts, the investment value and the first delivery dates (none given at the 18 Nov signing; see 23 Nov)",
+   "since": "2026-11-23",
+   "basis": "fact",
+   "source": "Maspero, 18 Nov 2026; Business Today Egypt, 19 Nov 2026; Daily News Egypt, 22 Nov 2026"
+  },
+  {
+   "item": "LuLu Hypermarket, Al Amerat (Muscat)",
+   "note": "Opening day and store size: Times of Oman alone gives 59,000 square feet (18 Nov; see 23 Nov); confirm with LuLu's own release or a second outlet",
+   "since": "2026-11-23",
+   "basis": "fact",
+   "source": "Times of Oman, 18 Nov 2026 (single source for the size)"
+  },
+  {
+   "item": "Vusion's offer for Pricer",
+   "note": "Acceptance level and outcome: the acceptance period is expected to run from about 8 Dec 2026 to 5 Jan 2027, with settlement from about 12 Jan 2027 (see 23 Nov)",
+   "since": "2026-11-23",
+   "basis": "fact",
+   "source": "Vusion release, 17 Nov 2026"
+  },
+  {
+   "item": "White Friday and Black Friday sales checks (Jordan and Saudi Arabia)",
+   "note": "Results of Jordan's widened market and online inspections (Petra, 11 Nov; see 23 Nov) and of the Saudi Ministry of Commerce's sales checks once the season ends; Saudi Gazette's report of Q3 inspection figures could not be read on 23 Nov, and no Saudi results were found on 24 Nov. Saudi Arabia: the Ministry of Commerce says it made 13,954 inspection tours of markets and commercial centres in November, with no violation figures yet (Sabq; Al-Jazirah, 25 Nov; see 26 Nov); no SPA or ministry copy was found on 26 Nov. A Jordan Times piece on retailers' concerns about the November sales could not be dated on 25 Nov. Jordan: Hala News (23 Nov) quotes the ministry's director of market monitoring on about 220 inspection tours of about 3,600 establishments since 1 Nov and 118 violations, 10 of them for fake offers or discounts; Roya (17 Nov) gave about 150 tours, about 2,000 establishments and 8 fake-offer violations. Single sources: confirm with Petra or the ministry before use. Egypt's Consumer Protection Agency reportedly set White Friday price rules, but the Ahram Online and Akhbar El Yom pages returned client errors; no Saudi or Jordanian results yet (checked 30 Nov)",
+   "since": "2026-11-23",
+   "basis": "fact",
+   "source": "Petra, 11 Nov 2026; Sabq and Al-Jazirah, 25 Nov 2026; Hala News, 23 Nov 2026 and Roya, 17 Nov 2026 (single sources for the Jordan figures)"
+  },
+  {
+   "item": "Mira, UAE Government AI assistant",
+   "note": "Unveiled on 23 Nov (see 24 Nov): open to the public from March 2027 (Khaleej Times, Al Bayan and Emarat Al Youm; The National's key-points line says March 2025, its text only 'March'), first services in residency, identity, passports, education and health, and all government services on the platform before the end of 2027. Next: WAM's text (only metadata could be read on 24 Nov), the full first-wave service list and whether private-sector services can connect. Earlier steps: federal AI agents must connect to a control tower (14 Oct) and Abu Dhabi launched TAMM Global (16 Oct); Dubai's City AI Agent (18 Nov) and the Global Star Rating (4 Nov) are separate; Saudi Arabia's personal AI agent on Tawakkalna (see 30 Nov) is a separate project (checked 30 Nov)",
+   "since": "2026-11-24",
+   "basis": "fact",
+   "source": "The National, Gulf News, Khaleej Times and Emarat Al Youm, 23 Nov 2026"
+  },
+  {
+   "item": "Domestic minimum top-up tax, Saudi Arabia (ZATCA)",
+   "note": "Applies from 1 Jan 2027 to multinational groups with consolidated annual revenue of EUR 750 million or more, bringing their effective rate to 15% (ZATCA, 19 Nov). Jarir puts the effect at about SAR 130 million on an assumed SAR 1.2 billion profit (see 24 Nov). BinDawood Holding expects a 'negligible' impact, its preliminary studies showing none, mainly because of its extensive economic presence in Saudi Arabia (Tadawul statement, Argaam, 24 Nov; see 25 Nov). Next: Tadawul disclosures by other listed retailers and mall owners, and the implementing rules (Argaam and a second listed company call it a draft law, while ZATCA's page announces implementation). New: Arab News (26 Nov), citing an Argaam tally, reports that Americana Restaurants expects no material change to its consolidated effective tax rate and that eXtra is among the companies still assessing their exposure",
+   "since": "2026-11-24",
+   "basis": "fact",
+   "source": "ZATCA, 19 Nov 2026; Argaam and Al Eqtisadiah, 23 Nov 2026; Argaam, 24 Nov 2026; Arab News, 26 Nov 2026"
+  },
+  {
+   "item": "FORMS, New Cairo (HIDAB Properties)",
+   "note": "HIDAB's first Egyptian project, offices, retail outlets and medical clinics on South 90th Street, delivery in H1 2027 (Daily News Egypt, 24 Nov; see 25 Nov). Next: whether it has a defined retail centre and its retail area, the sale or lease model, and HIDAB's origin and parent (not given). Daily News Egypt alone gives EGP 10bn of investment over two years, an EGP 7.5bn sales target, 36,000 sqm of land, 51,000 sqm built-up area and about 240 units: confirm with the developer or a second outlet. Arabic reports carry the same EGP 10bn headline figure (El Fagr returned a client error on 26 Nov; Arqam News and others not read)",
+   "since": "2026-11-25",
+   "basis": "fact",
+   "source": "Daily News Egypt, 24 Nov 2026"
+  },
+  {
+   "item": "Mom's Touch in Central Asia (One Food LLC, UHL CO)",
+   "note": "First Uzbekistan store at Chilanzar Shopping Center, Tashkent (The Korea Herald, 16 Nov; see 25 Nov). Next: the centre's official name, owner and GLA (not in the directory), the store's size (228 sqm and 70 seats in The Korea Herald only), further Uzbek sites, the Kyrgyzstan rollout and the first Kazakh restaurant, due in H1 2027. Headlines in The Korea Times (URL-dated 26 Oct) and Inside Retail Asia (28 Oct) report a Kazakhstan entry through a local food group and a 50-store plan (not read; one source for the figure); the Asia Business Daily and Seoul Economic Daily reports of 16 Nov (not read) may confirm the store size",
+   "since": "2026-11-25",
+   "basis": "fact",
+   "source": "The Korea Herald, 16 Nov 2026"
+  },
+  {
+   "item": "Bahrain Bourse and Infiniteware (agentic AI)",
+   "note": "Strategic partnership to deploy agentic AI across Bahrain's capital market (GDN, 24 Nov; see 25 Nov). Next: Bahrain Bourse's own release or BNA (none found on 25 Nov), the signatories, and the first services, including any for investor or customer service",
+   "since": "2026-11-25",
+   "basis": "fact",
+   "source": "Gulf Daily News, 24 Nov 2026"
+  },
+  {
+   "item": "BAY360, Jumeirah Lakes Towers (Sweid & Sweid)",
+   "note": "Construction financing from Bank of Sharjah and McLaren Construction as main contractor, with completion targeted for Q1 2028 against 'towards the end of 2027' at the February unveiling (GDN, 25 Nov; DMCC, 3 Feb; see 26 Nov). Next: the GLA and number of units (GDN alone gives a total of about 215,000 sq ft without naming the measure), leasing beyond the 22,000 sq ft Spinneys anchor, and the developer's or the bank's own release",
+   "since": "2026-11-26",
+   "basis": "fact",
+   "source": "Gulf Daily News, 25 Nov 2026; DMCC, 3 Feb 2026"
+  },
+  {
+   "item": "Kazakhstan's marking of clothing and light-industry goods (DataMatrix)",
+   "note": "Rules in force since 14 Nov; first obligations from 1 Dec 2026 (certain clothing, leather and faux-fur goods, bed and table linen), then 1 Mar 2027 and 1 Oct 2027, with stock already in shops to be marked by 1 Jan 2028 (Kursiv, 14 Nov; see 26 Nov). Next: the legal act and issuing body (not named), and how mall-based apparel retailers report readiness or delays",
+   "since": "2026-11-26",
+   "basis": "fact",
+   "source": "Kursiv, 14 Nov 2026"
+  },
+  {
+   "item": "Knowledge Gardens, Madinah (KEC)",
+   "note": "The planned private fund with BSF Capital and Fourmen Investments lapsed before definitive agreements (KEC disclosure, 29 Nov; see 30 Nov). Next: the bank financing decision, whether the scheme includes a shopping centre, its GLA and an opening year",
+   "since": "2026-11-30",
+   "basis": "fact",
+   "source": "Argaam and Arab News, 29 Nov 2026"
+  },
+  {
+   "item": "Ain Sebaa Mall, Casablanca (LabelVie)",
+   "note": "Opened 26 Nov (see 30 Nov). Confirm the GLA (the reports give 'more than 20,000 m²' without the measure), the store count and the cinema's operator and opening",
+   "since": "2026-11-30",
+   "basis": "fact",
+   "source": "La Vie éco, 26 Nov 2026; La Nouvelle Tribune, 27 Nov 2026"
+  },
+  {
+   "item": "C3 malls, New Administrative Capital (Global Retail Gate)",
+   "note": "Grand Market opened at the R3 district C3 mall (see 30 Nov); the rest of phase one opens gradually. Next: the mall's GLA and full opening, and the names and sites of GRG's other eight C3 malls",
+   "since": "2026-11-30",
+   "basis": "fact",
+   "source": "Amwal Al Ghad and Al Mal, 29 Nov 2026"
+  },
+  {
+   "item": "VANLİFE MALL (formerly Endülüs Park AVM), Bursa",
+   "note": "Purchase protocol signed (Vanlife statement, 10 Nov; see 30 Nov). Next: completion of the handover, the reopening date, GLA and tenants",
+   "since": "2026-11-30",
+   "basis": "fact",
+   "source": "Bursa Hakimiyet and Ekonomi Gazetesi, 12 Nov 2026"
+  },
+  {
+   "item": "Saudi personal AI agent on Tawakkalna (SDAIA)",
+   "note": "Launch on Tawakkalna next February (Sabq) or in Q1 2027 (Gulf News), after a 500-user pilot (see 30 Nov). Next: the launch date, the first services and whether private-sector services can connect",
+   "since": "2026-11-30",
+   "basis": "fact",
+   "source": "Sabq, 25 Nov 2026; Gulf News, 27 Nov 2026"
+  },
+  {
+   "item": "Seef Mall - Seef District re-letting (Seef Properties)",
+   "note": "Agreements with Apparel Group (29 Nov) and NAD Group Holdings (30 Nov), signed at Cityscape Bahrain (see 1 Dec). Next: opening dates and unit sizes for the new brands, and confirmation on Seef Properties' newsroom or a Bahrain Bourse disclosure (none found by 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "News of Bahrain, 29 and 30 Nov 2026"
+  },
+  {
+   "item": "Dubai Mall Online (Emaar, noon)",
+   "note": "How many of the mall's stores are on the app, its payment and loyalty terms, and Emaar's own announcement (see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Khaleej Times, 29 Nov 2026"
+  },
+  {
+   "item": "De'Longhi Coffee Lounge (DeFacto and Saruhan Holding)",
+   "note": "Sites of the next cafés in DeFacto's street and mall stores, the franchise terms and which MENA flagship stores are chosen; the partners also give up to 240 jobs and about five more DeFacto stores by 2027 (see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Mall Report and Ekonomi Dünya, 30 Nov 2026"
+  },
+  {
+   "item": "Shopping centre in Döşemealtı, Antalya (MEF Taşımacılık)",
+   "note": "The ÇED decision on the project introduction file of 18 Nov, the scheme's name and opening date, and confirmation of Mall Report's figures: 2,855 million TL of investment, 63,880 m² of shopping-centre area within 70,000 m² of construction, 90 stores, 5 cafés and restaurants, 12 fast-food units and 730 parking spaces (see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Mall Report, 25 Nov 2026 (single source)"
+  },
+  {
+   "item": "Lulu Express, Dubai (Lulu Retail)",
+   "note": "Site and size of the store Lulu disclosed on 30 Nov (Reuters brief): UAE Vartha alone places it at DIP Shopping Centre and gives 18,000 square feet; confirm from Lulu's ADX disclosure or release (see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Reuters brief and UAE Vartha, 30 Nov 2026"
+  },
+  {
+   "item": "lululemon in Türkiye (Fiba Perakende)",
+   "note": "Site of the next Türkiye store, due in December, and the store count, which only Mall Report gives (Zorlu Center as the seventh store in 18 months; see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Mall Report, 27 Nov 2026"
+  },
+  {
+   "item": "Price display rules, Egypt (Consumer Protection Agency)",
+   "note": "The agency's proposal for the final selling price to be shown on products from the factory, and the results of its checks on shops and online sellers (see 1 Dec)",
+   "since": "2026-12-01",
+   "basis": "fact",
+   "source": "Sky News Arabia, 18 Nov 2026"
+  }
+ ],
+ "no_findings": [
+  "Qatar",
+  "Kuwait",
+  "Oman",
+  "Pakistan",
+  "Jordan",
+  "Lebanon",
+  "Iraq",
+  "Morocco",
+  "Tunisia",
+  "Algeria",
+  "Libya",
+  "Azerbaijan",
+  "Georgia",
+  "Armenia",
+  "Kazakhstan",
+  "Uzbekistan",
+  "Kyrgyzstan",
+  "Afghanistan",
+  "Nigeria",
+  "Kenya"
+ ],
+ "searches_run": 106,
+ "notes": "Tuesday edition for Monday 30 November, prepared by the cloud cover run (started 07:14 Dubai), as no office PC run had started; built in a cloud clone with no computer linked. Four research passes (destinations, brands, member news, CX and AI), a targeted sweep for 30 Nov items and four verification batches, about 106 searches: four verified items are dated 30 Nov and seven from 16 to 29 Nov are new to the site. Inputs: the 2027 tracker names and the directory index were not available to this run. Not used: Tamdeen Group's newsroom item on Oud Fashion Talks (20 and 21 Nov), which states no Tamdeen role; Salesforce's Black Friday figures (read only on an unverified mirror); Argaam's 30 Nov analysis of SAMA point-of-sale data (single source, added to the Saudi consumer spending watch item); and Mall Report's piece on LPG cars in mall car parks (it restates a 2016 rule). Watch list: closed as lapsed (no news for 30 days): the Madinah Downtown mall and the Grand Uptown Mall outlet; added: Seef Mall's re-letting, Dubai Mall Online, De'Longhi Coffee Lounge, the Döşemealtı shopping centre, Lulu Express in Dubai, lululemon in Türkiye and Egypt's price display rules. Not readable: Mubasher article pages (robots), Sanayi Gazetesi, Dünya and Gazete Oksijen (client errors); AYD's index page still shows September as the newest month."
+}
