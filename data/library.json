@@ -1,5 +1,77 @@
 [
  {
+  "title": "Main Streets Across the World 2026 (36th edition)",
+  "publisher": "Cushman & Wakefield",
+  "doc_type": "market-report",
+  "country": "Global",
+  "date": "2026-11",
+  "url": "https://www.cushmanwakefield.com/en/insights/main-streets-across-the-world",
+  "pages": null,
+  "note": "C&W's annual ranking of the world's most expensive retail streets by headline rents, now in its 2026 edition covering 147 streets (the page still showed the 2025 edition on 23 Nov). The page gives no publication date: the month comes from the report link. PDF not opened, link from the publisher's page. Its top-ten summary names no Middle East street, so read the full report for Dubai, Riyadh, Doha, Kuwait, Istanbul and Cairo. Use for prime retail rent benchmarks in market briefings and congress content.",
+  "use_for": "research, RCM content",
+  "found": "2026-12-04"
+ },
+ {
+  "title": "The State of Fashion 2027",
+  "publisher": "The Business of Fashion and McKinsey & Company",
+  "doc_type": "research",
+  "country": "Global",
+  "date": "2026-11",
+  "url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/state%20of%20fashion%202027/sof2027-pdf.pdf",
+  "pages": null,
+  "note": "The annual BoF-McKinsey outlook for the fashion industry. The report prints no date; launch coverage is dated 30 Nov 2026, so the month is an estimate. It reports that executives' net sentiment on the Middle East has fallen from +79 to +27, 'the steepest drop of any region', and that new luxury store square footage fell 46 percent in H1 2026 as brands favour fewer, larger, experience-led flagships. Use for congress content and briefings on fashion tenants' store plans.",
+  "use_for": "events, research",
+  "found": "2026-12-04"
+ },
+ {
+  "title": "Annual Report 2025 (Board of Directors Report 2025)",
+  "publisher": "Jarir Marketing Company",
+  "doc_type": "annual-report",
+  "country": "Saudi Arabia",
+  "date": "2026-04",
+  "url": "https://wps-media.jarir.com/wp-content/uploads/2026/04/JB_AnnualReport_2025_EN.pdf",
+  "pages": null,
+  "note": "Current edition, for the year to 31 Dec 2025 (the month comes from the upload folder). Jarir says it took its showroom network to 75 locations by the end of 2025, with a table splitting them between Saudi Arabia and other GCC countries (hard to read in the PDF), and that 2025 sales reached SAR 11,365.2 million, up 7.0%. Use for tenant data on Jarir's showrooms in malls and for membership conversations.",
+  "use_for": "directory, membership",
+  "found": "2026-12-04"
+ },
+ {
+  "title": "Investor Presentation Q2 2026",
+  "publisher": "BinDawood Holding Company",
+  "doc_type": "investor",
+  "country": "Saudi Arabia",
+  "date": "2026-08-11",
+  "url": "https://www.bindawoodholding.com/wp-content/uploads/2026/08/BDH-Investor-Presentation-Q2-2026.pdf",
+  "pages": null,
+  "note": "Cover dated 11 August 2026, covering H1 2026: revenue SAR 3,454.5 million against SAR 3,148.7 million a year earlier (+9.7%) and net profit SAR 124.4 million (+7.1%). It covers the BinDawood and Danube grocery formats, a first franchised branch in Qatar (opened in February 2026) and the Zahrat Al-Rawdah pharmacies; the store tables are hard to read in the PDF. The newest BinDawood deck found on 4 Dec; check its investor page for Q3 2026. Use for grocery-anchor data in the directory.",
+  "use_for": "directory",
+  "found": "2026-12-04"
+ },
+ {
+  "title": "29th Global CEO Survey: Consumer Markets findings, Middle East",
+  "publisher": "PwC Middle East",
+  "doc_type": "research",
+  "country": "Middle East",
+  "date": "2026-02-25",
+  "url": "https://www.pwc.com/m1/en/ceo-survey/29th-ceo-survey-middle-east-findings-2026/29th-ceo-survey-consumer-markets.html",
+  "pages": null,
+  "note": "Reference web page (no PDF of this sector report), the current 29th edition released 25 Feb 2026: consumer-markets chief executives in the Middle East on growth, AI adoption in demand generation and customer experience, threats and deals, compared with global peers. Older than six months, kept as the current edition. Use for CX and AI-in-retail session content and membership conversations.",
+  "use_for": "research, CX",
+  "found": "2026-12-04"
+ },
+ {
+  "title": "PSX notice PSX/N-1229: draft prospectus of Khaadi Pakistan Limited placed for public comments",
+  "publisher": "Pakistan Stock Exchange",
+  "doc_type": "filing",
+  "country": "Pakistan",
+  "date": "2026-10-08",
+  "url": "https://dps.psx.com.pk/download/attachment/285279-1.pdf",
+  "pages": null,
+  "note": "Exchange notice of 8 Oct 2026 placing fashion retailer Khaadi's draft prospectus for public comment: an IPO of 250 million shares by book building at a floor price of PKR 12.40, with proceeds for repaying bridge financing and opening eight new 'Experience Stores'; the bidding dates are left blank. Profit reported the IPO pushed to December (see 13 Nov). Use for the Khaadi retailer profile and to check the book-building dates when PSX announces them.",
+  "use_for": "directory",
+  "found": "2026-12-04"
+ },
+ {
   "title": "Cenomi Centers Earnings Presentation for the period ended 30 September 2026 (Q3 2026)",
   "publisher": "Cenomi Centers (Arabian Centres Company)",
   "doc_type": "investor",

@@ -1,6 +1,6 @@
 {
  "schema": "mecsr-intel/1",
- "latest": "2026-12-01",
+ "latest": "2026-12-04",
  "days": [
   {
    "date": "2026-06-16",
@@ -629,6 +629,20 @@
    "date": "2026-12-01",
    "status": "full",
    "findings": 11,
+   "legacy": false,
+   "week": "2026-W49"
+  },
+  {
+   "date": "2026-12-03",
+   "status": "full",
+   "findings": 10,
+   "legacy": false,
+   "week": "2026-W49"
+  },
+  {
+   "date": "2026-12-04",
+   "status": "quiet",
+   "findings": 12,
    "legacy": false,
    "week": "2026-W49"
   }
