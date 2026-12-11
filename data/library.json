@@ -1,5 +1,65 @@
 [
  {
+  "title": "Our Approach to Adopting AI: Building the Bank of the Future",
+  "publisher": "Emirates NBD",
+  "doc_type": "policy",
+  "country": "UAE",
+  "date": "2026-08",
+  "url": "https://www.emiratesnbd.com/-/media/enbd/files/pdf/our-approach-to-adopting-ai.pdf",
+  "pages": 34,
+  "note": "Emirates NBD's statement of how it governs AI, dated August 2026 (day not shown): eight principles, among them fairness and consumer protection, human oversight, transparency and privacy; a five-stage delivery lifecycle with readiness gates; and a central AI platform with guardrails, audit trails and a named human owner for each system. The customer-facing sections cover virtual agents that hand over to staff, AI scam detection, faster digital onboarding and consent-based personalisation. A UAE reference for MECSC work on governing customer-facing AI.",
+  "use_for": "CX, RCM content",
+  "found": "2026-12-11"
+ },
+ {
+  "title": "Lulu Retail Q3 2026 earnings presentation",
+  "publisher": "Lulu Retail Holdings",
+  "doc_type": "investor",
+  "country": "UAE",
+  "date": "2026-11-05",
+  "url": "https://www.luluretail.com/media/xw1lz2ha/lulu_retail_q3_2026-earnings-presentation_vf.pdf",
+  "pages": null,
+  "note": "Listed with the date 5 Nov 2026 on Lulu Retail's financial-results page; PDF not opened, link from the publisher's page. The successor to the Q2 2026 presentation in the library: use it for Lulu's results and store network.",
+  "use_for": "membership, research",
+  "found": "2026-12-11"
+ },
+ {
+  "title": "Lulu Retail Q3 2026 earnings release",
+  "publisher": "Lulu Retail Holdings",
+  "doc_type": "investor",
+  "country": "UAE",
+  "date": "2026-11-05",
+  "url": "https://www.luluretail.com/media/abkdolwn/lulu-retail-q3-2026-earnings-release_english_051126.pdf",
+  "pages": null,
+  "note": "Listed with the date 5 Nov 2026 on Lulu Retail's financial-results page, which also lists the Q3 2026 MD&A and the signed financial statements; PDF not opened, link from the publisher's page. The primary source for Lulu's Q3 and nine-month 2026 figures.",
+  "use_for": "membership, research",
+  "found": "2026-12-11"
+ },
+ {
+  "title": "Oman Property Market Report Q3 2026",
+  "publisher": "Savills",
+  "doc_type": "market-report",
+  "country": "Oman",
+  "date": "2026-12-01",
+  "url": "https://pdf.euro.savills.co.uk/oman/oman-property-market-report---q3-2026.pdf",
+  "pages": null,
+  "note": "Dated 1 December 2026 on Savills' publication page, which links the PDF; PDF not opened. Covers Muscat's residential and office markets, transactions, mortgages and the wider economy, with data to Q2 and October 2026; the page mentions no retail findings. The successor to the Q2 2026 edition in the library; background for the Oman listings.",
+  "use_for": "research, directory",
+  "found": "2026-12-11"
+ },
+ {
+  "title": "Mavi 9M 2026 results press release (1 February to 31 October 2026)",
+  "publisher": "Mavi Giyim Sanayi ve Ticaret A.Ş.",
+  "doc_type": "investor",
+  "country": "Türkiye",
+  "date": "2026-12-09",
+  "url": "https://www.mavicompany.com/i/assets/documents/2026/Q3/09122026-press-en.pdf",
+  "pages": null,
+  "note": "Mavi's English press release dated 9 December 2026: revenue, EBITDA, net profit and net cash under inflation accounting, store moves in Türkiye and the US, and the revised guidance for the year to 31 January 2027. Mavi's press-release listing shows the date as 09.12.2025, an error on the page; the PDF itself is dated 9 December 2026.",
+  "use_for": "directory (Retail Brands), research",
+  "found": "2026-12-11"
+ },
+ {
   "title": "AAW opens an ASICS store at Aventura Mall in Jaber Al-Ahmad City",
   "publisher": "Arab Times (print edition)",
   "doc_type": "other",
