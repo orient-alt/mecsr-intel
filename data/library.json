@@ -1,5 +1,41 @@
 [
  {
+  "title": "Global retail outlook, 2027",
+  "publisher": "JLL",
+  "doc_type": "market-report",
+  "country": "Global",
+  "date": "2026-12-08",
+  "url": "https://www.jll.com/en-us/insights/market-outlook/2027-global-real-estate/retail",
+  "pages": null,
+  "note": "Retail chapter of JLL's Global real estate outlook, 2027, dated 8 December 2026 (web page; the PDF link has no address in the page text, so the PDF was not opened). Themes: shoppers trading down at all income levels; value and discount retailers, grocers included, leading store expansion; steady leasing demand for vacant units; grocery- and value-anchored daily-needs centres favoured. It does not cover the Middle East. Global context for event programmes and member briefings, not for Gulf figures.",
+  "use_for": "events, research",
+  "found": "2026-12-14"
+ },
+ {
+  "title": "Shopping in the age of AI: Redefining stores for a new era",
+  "publisher": "McKinsey & Company, with ICSC",
+  "doc_type": "research",
+  "country": "United States",
+  "date": "2026-04",
+  "url": "https://www.mckinsey.com/~/media/mckinsey/industries/retail/our%20insights/shopping%20in%20the%20age%20of%20ai%20redefining%20stores%20for%20a%20new%20era/shopping-in-the-age-of-ai-redefining-stores-for-a-new-era.pdf",
+  "pages": null,
+  "note": "McKinsey report with ICSC, which ran the consumer survey (April 2026, day not shown). It covers how shoppers use AI tools before buying, McKinsey's projection of agentic-commerce revenue by 2030, why shoppers choose stores (in-stock reliability, research online before visiting) and experiential retail among younger shoppers. US scope, with no Gulf data. Useful for AI-in-retail sessions and member briefings on the role of the store.",
+  "use_for": "events, research",
+  "found": "2026-12-14"
+ },
+ {
+  "title": "Visitor Experience (VX) Guidelines: Department of Culture and Tourism - Abu Dhabi release",
+  "publisher": "Department of Culture and Tourism - Abu Dhabi (Abu Dhabi Media Office)",
+  "doc_type": "cx-standard",
+  "country": "UAE",
+  "date": "2026-09-18",
+  "url": "https://www.mediaoffice.abudhabi/en/tourism/department-of-culture-and-tourism-abu-dhabi-releases-visitor-experience-guidelines/",
+  "pages": null,
+  "note": "Official release of 18 September 2026 on DCT Abu Dhabi's Visitor Experience Guidelines, refined with the Abu Dhabi Quality and Conformity Council and covering 11 touchpoints, malls among them, alongside cultural sites, museums, mobility, attractions, hospitality, tour guides and operators, visitor information, events, the cruise terminal and the airport; DCT says it runs audits and compliance checks as the rollout expands. A reference page: the guidelines document itself is not linked and was not opened. Relevant to MECSC's CX standards work and to members with Abu Dhabi malls.",
+  "use_for": "CX",
+  "found": "2026-12-14"
+ },
+ {
   "title": "Our Approach to Adopting AI: Building the Bank of the Future",
   "publisher": "Emirates NBD",
   "doc_type": "policy",
