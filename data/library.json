@@ -1,5 +1,77 @@
 [
  {
+  "title": "Dubai Annual Retail Market Update 2026/2027",
+  "publisher": "Cushman & Wakefield Core",
+  "doc_type": "market-report",
+  "country": "UAE",
+  "date": "2026-12-16",
+  "url": "https://www.cushwake.ae/en/reports/dubai-annual-retail-market-update-20262027",
+  "pages": null,
+  "note": "The newest edition of the annual Dubai retail review (the 2025/2026 edition of 4 Dec 2025 is already in the library), dated 16 Dec 2026 on Cushman & Wakefield Core's MarketBeats list: 2026 trading, rents and occupancy, demand and the pipeline of upcoming projects. Report page opened; the PDF was not opened.",
+  "use_for": "directory, events",
+  "found": "2026-12-21"
+ },
+ {
+  "title": "Saudi Arabia Real Estate Market Review Q3 2026",
+  "publisher": "CBRE",
+  "doc_type": "market-report",
+  "country": "Saudi Arabia",
+  "date": "2026-11-24",
+  "url": "https://www.cbre.com/insights/figures/saudi-arabia-real-estate-market-review-q3-2026",
+  "pages": null,
+  "note": "Replaces the Q2 2026 edition in the library: offices, residential, retail, hospitality and industrial in Saudi Arabia. The report page's retail text covers consumer spending but gives no mall rents, occupancy or supply for Riyadh, Jeddah or Dammam, so check the PDF for those. Report page opened (dated 24 Nov 2026); the PDF was not opened.",
+  "use_for": "research",
+  "found": "2026-12-21"
+ },
+ {
+  "title": "Destination Saudi 2026",
+  "publisher": "Knight Frank",
+  "doc_type": "market-report",
+  "country": "Saudi Arabia",
+  "date": "2026",
+  "url": "https://content.knightfrank.com/research/2816/documents/en/destination-saudi-2026-12751.pdf",
+  "pages": null,
+  "note": "International demand for Saudi property after the non-Saudi ownership law took effect in January 2026, with sections on the reforms, a survey of prospective buyers, branded residences, offices, hospitality and retail and F&B. PDF opened from Knight Frank's own server; month not shown (it refers to events up to 22 Jan 2026).",
+  "use_for": "research, events",
+  "found": "2026-12-21"
+ },
+ {
+  "title": "Financial Results of Dolmen City REIT for the Quarter Ended September 2026",
+  "publisher": "Arif Habib Dolmen REIT Management (manager of Dolmen City REIT)",
+  "doc_type": "filing",
+  "country": "Pakistan",
+  "date": "2026-10",
+  "url": "https://www.arifhabibdolmenreit.com/wp-content/uploads/2026/10/Financials-Results-of-Dolmen-City-REIT-for-the-Quarter-Ended-September-2026.pdf",
+  "pages": null,
+  "note": "Quarterly results of the REIT that owns the Dolmen City complex in Karachi, home of Dolmen Mall Clifton. PDF not opened, link from the publisher's announcements page; month taken from the upload folder (the page shows no dates).",
+  "use_for": "directory",
+  "found": "2026-12-21"
+ },
+ {
+  "title": "Requirements for Recreational Facilities (Arabic)",
+  "publisher": "Ministry of Municipalities and Housing, Saudi Arabia",
+  "doc_type": "guideline",
+  "country": "Saudi Arabia",
+  "date": "2024-11",
+  "url": "https://momah.gov.sa/sites/default/files/2024-11/ashtratat%20almrafq%20altrfyhyt.pdf",
+  "pages": null,
+  "note": "Municipal requirements for recreational facilities such as entertainment centres and amusement parks (cinemas and theatres excluded): licensing, building and fire codes with Civil Defence approval, site and parking rules and rules for games areas. PDF opened; no issue date is printed, so the month comes from the upload folder. A companion to the ministry's commercial-complex, restaurant and retail requirements already in the library.",
+  "use_for": "membership, directory",
+  "found": "2026-12-21"
+ },
+ {
+  "title": "Guidance on ADGM's Consumer Protection Regulations (For Retailers)",
+  "publisher": "Abu Dhabi Global Market (ADGM) Registration Authority",
+  "doc_type": "guideline",
+  "country": "UAE",
+  "date": "2025-12",
+  "url": "https://assets.adgm.com/download/assets/Guidance+-+Consumer+Protection+%28For+Retailers%29.pdf/962a242cd67b11f0ba44defed5a63aeb",
+  "pages": null,
+  "note": "Non-binding guidance for retailers in ADGM, including on Al Maryah and Al Reem Islands: price display, advertising, invoices, warranties and after-sales service, refunds, repairs and replacements, a documented complaints process and notice of serious product risks. PDF opened (dated December 2025). Useful for MECSC complaints and service training and for members trading on Al Maryah and Al Reem Islands.",
+  "use_for": "CX, membership",
+  "found": "2026-12-21"
+ },
+ {
   "title": "Global retail outlook, 2027",
   "publisher": "JLL",
   "doc_type": "market-report",
