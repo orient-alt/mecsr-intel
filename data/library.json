@@ -1,5 +1,51 @@
 [
  {
+  "title": "Voice of the Consumer 2026: Middle East findings",
+  "publisher": "PwC Middle East",
+  "doc_type": "research",
+  "country": "Saudi Arabia, UAE, Qatar, Egypt",
+  "date": "2026-11-23",
+  "url": "https://www.pwc.com/m1/en/publications/2026/docs/pwc-voice-of-the-consumer-middle-east-2026.pdf",
+  "pages": null,
+  "note": "The Middle East cut of PwC's global consumer survey (21,808 respondents worldwide), from 2,614 respondents in Saudi Arabia, the UAE, Qatar and Egypt, on health and wellness shopping: 75% use AI tools first for a health or wellness question (51% globally), and pharmacies are the most used channel for wellness products (76%), ahead of online marketplaces (41%) and supermarkets (36%). Date from PwC's landing page; no page count printed. Background on AI-assisted shopping and on pharmacy and wellness tenants.",
+  "use_for": "research, CX",
+  "found": "2026-12-25"
+ },
+ {
+  "title": "Rewiring GCC countries for AI: Realizing value in government",
+  "publisher": "McKinsey & Company (QuantumBlack, AI by McKinsey)",
+  "doc_type": "research",
+  "country": "GCC",
+  "date": "2026-11-23",
+  "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/rewiring-gcc-countries-for-ai-realizing-value-in-government",
+  "pages": 13,
+  "note": "Survey supported by the GCC Board Directors Institute: about 150 senior leaders, including 135 survey respondents, between 11 Aug and 12 Oct 2026. 86% say their organisations use AI in at least one function in 2026 (62% in 2023), 81% have redesigned at least one workflow, and 16% count as front-runners, with a workflow redesigned, at least one AI agent running live and roles redesigned around agents. Newer than the library's 'The state of AI in GCC countries' (November 2025); no retail figures. For MECSC benchmarking of AI in customer service.",
+  "use_for": "CX, research",
+  "found": "2026-12-25"
+ },
+ {
+  "title": "From AI ambition to enterprise value: The evolving CIO mandate in the GCC (EMEA CIO Survey 2027: GCC findings)",
+  "publisher": "PwC Middle East",
+  "doc_type": "research",
+  "country": "GCC",
+  "date": "2026-11-09",
+  "url": "https://www.pwc.com/m1/en/publications/gcc-cio-survey-2026.html",
+  "pages": null,
+  "note": "Web publication, no PDF. 93% of GCC CIOs with sight of their AI budget expect it to rise, but only 21% are scaling or have embedded transformation across the enterprise (18% scaling, 3% fully embedded); 86% expect agentic capacity to grow over the next 18 months and 48% expect agents to outnumber people in at least one function or team by 2030; compliance and regulation and legacy integration are each cited by 47% as barriers, skills by 46%. Not retail-specific: background for MECSC sessions on AI agents in service operations.",
+  "use_for": "CX, research",
+  "found": "2026-12-25"
+ },
+ {
+  "title": "Aldar lists Al Falah Village Centres as 'Al Falah Plaza' and confirms its GLA of 11,296 m2",
+  "publisher": "Aldar Annual Report 2024, Operating Review",
+  "doc_type": "other",
+  "country": "UAE",
+  "date": "2025",
+  "url": "https://www.aldar.com/aldar-report2024/documents/aldar-annual-report-2024-Operating-Review.pdf",
+  "note": "PDF cited in an intel finding",
+  "found": "2026-12-25"
+ },
+ {
   "title": "Cenomi Centers plans to turn Haifa Mall in Jeddah into an outlet mall in the first half of 2027",
   "publisher": "Cenomi Centers (press release)",
   "doc_type": "other",
