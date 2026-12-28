@@ -1,5 +1,75 @@
 [
  {
+  "title": "How Consumers Are Using AI to Shop and Buy",
+  "publisher": "Boston Consulting Group",
+  "doc_type": "research",
+  "country": "Global (12 markets, including Türkiye)",
+  "date": "2026-12",
+  "url": "https://www.bcg.com/publications/2026/how-consumers-use-ai-to-shop-and-buy",
+  "pages": null,
+  "note": "BCG's survey of more than 13,000 consumers in 12 markets, with Türkiye among the four developing markets and no GCC market: shopping with AI tripled to 31% of consumers in 2026, and 39% of AI users would let it buy for them. A web article with a download button but no PDF address shown; dated 8 Dec in the page metadata. Background for AI-in-retail sessions and member briefings.",
+  "use_for": "research, events",
+  "found": "2026-12-28"
+ },
+ {
+  "title": "Requirements for Groceries, Supply Stores and Central Markets (Arabic)",
+  "publisher": "Ministry of Municipalities and Housing, Saudi Arabia",
+  "doc_type": "guideline",
+  "country": "Saudi Arabia",
+  "date": "2026-06",
+  "url": "https://momah.gov.sa/sites/default/files/2026-09/%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D8%B7%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%86%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9.pdf",
+  "pages": null,
+  "note": "Licensing and operating requirements for kiosks, groceries (at least 24 m²), supply stores (100 to 499 m²) and central markets (500 m² and above). Kiosks in commercial complexes need at least 4 m², must stand at least 6 m from building entrances and leave a 1.8 m walkway; fire protection follows SBC 801. Cover dated 1448 H / 2026, footer 'last updated' 29 Jun 2026. Adds to the commercial-complex, restaurant and non-food retail requirements already in the library.",
+  "use_for": "membership, directory",
+  "found": "2026-12-28"
+ },
+ {
+  "title": "2027 Awards Criteria: UK Customer Satisfaction Awards",
+  "publisher": "The Institute of Customer Service (UK)",
+  "doc_type": "cx-standard",
+  "country": "United Kingdom",
+  "date": "2026-06",
+  "url": "https://www.instituteofcustomerservice.com/wp-content/uploads/2026/06/2027-Awards-Criteria.pdf",
+  "pages": null,
+  "note": "Judging criteria for the 18 categories of the UK Customer Satisfaction Awards 2027, among them Best Customer Experience, Best Use of Customer Insight, Best Employee Engagement Strategy, Best for Customer Trust and Best Customer Outcome through AI & Automation, each with the evidence judges look for; no scoring weights or deadlines. No date or publisher printed: the month comes from the upload folder on the Institute's own site. A benchmark for MECSC's award categories and judging guidance.",
+  "use_for": "CX, events",
+  "found": "2026-12-28"
+ },
+ {
+  "title": "Torunlar GYO consolidated financial report, Q3 2026 (1 January to 30 September 2026)",
+  "publisher": "Torunlar GYO, filed on KAP",
+  "doc_type": "filing",
+  "country": "Türkiye",
+  "date": "2026-11-09",
+  "url": "https://kap.org.tr/en/api/BildirimPdf/1695835",
+  "pages": null,
+  "note": "English KAP notification of 9 Nov 2026: the consolidated balance sheet at 30 Sep 2026 and the nine-month and third-quarter income and cash-flow statements in thousand TL, with investment property of 155,327,000 thousand TL. No mall-level GLA, occupancy or footfall: the H1 2026 activity report already in the library remains the source for those.",
+  "use_for": "research, directory",
+  "found": "2026-12-28"
+ },
+ {
+  "title": "Lulu Retail Holdings PLC: interim condensed consolidated financial statements, nine months to 30 September 2026",
+  "publisher": "Lulu Retail Holdings",
+  "doc_type": "filing",
+  "country": "UAE",
+  "date": "2026-11-05",
+  "url": "https://www.luluretail.com/media/mjmb1wm4/enfs-lrh-plc-sep26-signed-copy.pdf",
+  "pages": null,
+  "note": "Signed, unaudited interim statements for the nine months to 30 September 2026, with Deloitte's review report dated 5 Nov 2026. Complements the Q3 2026 earnings presentation and release already in the library.",
+  "use_for": "research, membership",
+  "found": "2026-12-28"
+ },
+ {
+  "title": "Cenomi Centers opens Westfield Riyadh to visitors in a preview phase from 28 December",
+  "publisher": "Cenomi Centers (press release)",
+  "doc_type": "other",
+  "country": "Saudi Arabia",
+  "date": "2026-12-27",
+  "url": "https://centers.cenomi.com/wp-content/uploads/sites/2/2026/12/Westfield-Riyadh-EN-PRL-27122026.pdf",
+  "note": "PDF cited in an intel finding",
+  "found": "2026-12-28"
+ },
+ {
   "title": "Voice of the Consumer 2026: Middle East findings",
   "publisher": "PwC Middle East",
   "doc_type": "research",
