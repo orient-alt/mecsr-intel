@@ -1,5 +1,87 @@
 [
  {
+  "title": "AVM Ciro Endeksi Kasım 2026 (shopping centre turnover index, November 2026)",
+  "publisher": "AYD (Alışveriş Merkezleri ve Yatırımcıları Derneği), with Akademetre Research",
+  "doc_type": "market-report",
+  "country": "Türkiye",
+  "date": "2026-12-30",
+  "url": "https://www.ayd.org.tr/kasim-2026-ciro-endeksi",
+  "pages": null,
+  "note": "Web page with charts, listed by AYD on 30 Dec 2026 (the page itself carries no date). Turnover per square metre of leasable area of 22,714 TL in November 2026, up 19.1% nominal on a year earlier against annual CPI of 30.1%, a real fall of 8.5%; up 1.2% on October, with the index at 5,958 (2010 = 100); the visitor index flat year on year and down 2.0% on October; Istanbul 26,627 TL and Anadolu 20,105 TL per square metre; no category grew in real terms. Its figures were a finding on 29 Dec; this keeps the monthly series in the library.",
+  "use_for": "research, directory",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "Almaty MarketBeat Q3 2026",
+  "publisher": "Cushman & Wakefield | Veritas (Kazakhstan)",
+  "doc_type": "market-report",
+  "country": "Kazakhstan",
+  "date": "2026-11-05",
+  "url": "http://cushwake.kz/storage/files/doc/CWV-Almaty-Q3-2026%20-eng.pdf",
+  "pages": null,
+  "note": "Date from Cushman & Wakefield Kazakhstan's research page; the PDF shows only the quarter. Covers Almaty's office, retail, industrial and warehouse, F&B and flexible-space markets. Retail: Abai Plaza, the redeveloped former Tigrahaud market, reopened in September 2026 with 55 tenants after a KZT 4.5 billion modernisation (7,300 sq m, not stated as GLA): a lead to check for the Directory; retail sales volume up 4.9% in January to September 2026. No shopping-centre stock, vacancy or rents. Newer than the Q2 edition in the library.",
+  "use_for": "directory, research",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "Tashkent MarketBeat Q3 2026",
+  "publisher": "Cushman & Wakefield | Veritas (Kazakhstan)",
+  "doc_type": "market-report",
+  "country": "Uzbekistan",
+  "date": "2026-11-05",
+  "url": "https://cushwake.kz/en/research-insights/tashkent-marketbeat-q3-2026",
+  "pages": null,
+  "note": "Research page dated 5 Nov 2026 with a link to the PDF (PDF not opened, link from the publisher's page). Quarterly review of Tashkent's commercial property markets; the page does not list the sectors covered. Newer than the Q2 edition in the library.",
+  "use_for": "research",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "Emaar Properties PJSC Investor Presentation 9M 2026",
+  "publisher": "Emaar Properties",
+  "doc_type": "investor",
+  "country": "UAE",
+  "date": "2026",
+  "url": "https://www.emaar.com/cms-media/uploads/Emaar-Properties_Investor-Presentation_9M-2026_F.pdf",
+  "pages": null,
+  "note": "Nine months to 30 September 2026; month of issue not shown. Emaar Malls: revenue of AED 4,628 million (up 9%), EBITDA of AED 4,027 million (up 11%) and net profit of AED 2,895 million; portfolio occupancy 98%+; footfall about 130.3 million, down 11.6% on 9M 2025, and tenant sales down 10%. Pipeline: the Dubai Mall expansion at Grand Drive (about 440K sq ft, expected H2 2028), Dubai Expo Mall (about 385K sq ft, expected H2 2027) and Dubai Square Mall at Dubai Creek Harbour (completion expected in three years). Newer than the H1 2026 presentation in the library.",
+  "use_for": "directory, research",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "Emaar Properties PJSC and its Subsidiaries: unaudited interim condensed consolidated financial statements for the period ended 30 September 2026",
+  "publisher": "Emaar Properties",
+  "doc_type": "filing",
+  "country": "UAE",
+  "date": "2026-11-05",
+  "url": "https://uae-cms.emaar.com/uploads/Emaar-Properties-PJSC-and-its-Sub---30-Sept-2026---English.pdf",
+  "pages": null,
+  "note": "Reviewed by Ernst & Young Middle East (Dubai Branch), whose review report is dated 5 November 2026; authorised for issue the same day. Nine-month net profit of AED 17,109,099 thousand. Pairs with the nine-month results release already in the library.",
+  "use_for": "research",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "Agentic Commerce: Market Insights & Outlook, United Arab Emirates",
+  "publisher": "Fast Company Middle East (commissioned by Visa; research by Probity)",
+  "doc_type": "research",
+  "country": "UAE",
+  "date": "2026",
+  "url": "https://resources.fastcompanyme.com/wp-content/uploads/reports/FC_x_Visa_Agentic_Commerce:_Market_Insights_&_Outlook_United_Arab_Emirates.pdf",
+  "pages": 25,
+  "note": "Month not shown: the PDF carries no publication date and fieldwork ran from October 2025 to January 2026. Visa-commissioned survey of 800 senior decision-makers (300 in the UAE, 300 in Saudi Arabia, 200 in Egypt). UAE: 59.1% interested or very interested in agentic commerce, 58.7% exploring or piloting human-supervised AI purchasing, 2.9% fully implemented and 68% expecting it to be disruptive within two years; data privacy and security is the top barrier (24.5%). Sponsored research: cite it as Visa-commissioned. Background for the watch item on standards for agent-led shopping.",
+  "use_for": "research, CX",
+  "found": "2027-01-01"
+ },
+ {
+  "title": "UAE adds e-invoicing exclusions for board members' duties, non-taxable individuals and small imports through VAT-registered agents",
+  "publisher": "UAE Ministry of Finance, Ministerial Decision No. 269 of 2026 (PDF, issue date left blank)",
+  "doc_type": "other",
+  "country": "UAE",
+  "date": "2026-12",
+  "url": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf",
+  "note": "PDF cited in an intel finding",
+  "found": "2027-01-01"
+ },
+ {
   "title": "Seef Properties B.S.C.: Interim Condensed Consolidated Financial Statements (reviewed), nine months ended 30 September 2026",
   "publisher": "Seef Properties B.S.C. (Bahrain Bourse filing)",
   "doc_type": "filing",
